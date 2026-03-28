@@ -1,0 +1,44 @@
+{
+  "9fe1601131382fde": {
+    "device_class": "ATM",
+    "class_id": 0,
+    "trust_score": 900,
+    "registered": true
+  },
+  "77d8d135c5b6e123": {
+    "device_class": "POS_Terminal",
+    "class_id": 1,
+    "trust_score": 800,
+    "registered": true
+  },
+  "91365172f2cace61": {
+    "device_class": "IP_Camera",
+    "class_id": 2,
+    "trust_score": 750,
+    "registered": true
+  },
+  "30fc396eb8c63e24": {
+    "device_class": "EnvSensor",
+    "class_id": 3,
+    "trust_score": 700,
+    "registered": true
+  },
+  "34cc9581123a035c": {
+    "device_class": "Gateway",
+    "class_id": 4,
+    "trust_score": 850,
+    "registered": true
+  },
+  "52587114ffa5fd90": {
+    "device_class": "Laptop",
+    "class_id": 5,
+    "trust_score": 750,
+    "registered": true
+  },
+  "50a77b116a053dd6": {
+    "device_class": "Mobile",
+    "class_id": 6,
+    "trust_score": 500,
+    "registered": true
+  }
+}

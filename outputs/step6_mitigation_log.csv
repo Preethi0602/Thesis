@@ -1,0 +1,3241 @@
+flow_idx,tier,action,detail
+9,T1,Port Isolation,DROP all packets from DEV_002
+9,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9,T4,Forensics Ledger,Signed timestamped tx appended
+9,T5,SOC Dispatch,JSON forensic report sent to SOC
+56,T1,Port Isolation,DROP all packets from DEV_000
+56,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+56,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+56,T4,Forensics Ledger,Signed timestamped tx appended
+56,T5,SOC Dispatch,JSON forensic report sent to SOC
+80,T1,Port Isolation,DROP all packets from DEV_003
+80,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+80,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+80,T4,Forensics Ledger,Signed timestamped tx appended
+80,T5,SOC Dispatch,JSON forensic report sent to SOC
+85,T1,Port Isolation,DROP all packets from DEV_001
+85,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+85,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+85,T4,Forensics Ledger,Signed timestamped tx appended
+85,T5,SOC Dispatch,JSON forensic report sent to SOC
+91,T1,Port Isolation,DROP all packets from DEV_000
+91,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+91,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+91,T4,Forensics Ledger,Signed timestamped tx appended
+91,T5,SOC Dispatch,JSON forensic report sent to SOC
+119,T1,Port Isolation,DROP all packets from DEV_000
+119,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+119,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+119,T4,Forensics Ledger,Signed timestamped tx appended
+119,T5,SOC Dispatch,JSON forensic report sent to SOC
+128,T1,Port Isolation,DROP all packets from DEV_002
+128,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+128,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+128,T4,Forensics Ledger,Signed timestamped tx appended
+128,T5,SOC Dispatch,JSON forensic report sent to SOC
+147,T1,Port Isolation,DROP all packets from DEV_000
+147,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+147,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+147,T4,Forensics Ledger,Signed timestamped tx appended
+147,T5,SOC Dispatch,JSON forensic report sent to SOC
+188,T1,Port Isolation,DROP all packets from DEV_006
+188,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+188,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+188,T4,Forensics Ledger,Signed timestamped tx appended
+188,T5,SOC Dispatch,JSON forensic report sent to SOC
+194,T1,Port Isolation,DROP all packets from DEV_005
+194,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+194,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+194,T4,Forensics Ledger,Signed timestamped tx appended
+194,T5,SOC Dispatch,JSON forensic report sent to SOC
+209,T1,Port Isolation,DROP all packets from DEV_006
+209,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+209,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+209,T4,Forensics Ledger,Signed timestamped tx appended
+209,T5,SOC Dispatch,JSON forensic report sent to SOC
+210,T1,Port Isolation,DROP all packets from DEV_000
+210,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+210,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+210,T4,Forensics Ledger,Signed timestamped tx appended
+210,T5,SOC Dispatch,JSON forensic report sent to SOC
+223,T1,Port Isolation,DROP all packets from DEV_006
+223,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+223,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+223,T4,Forensics Ledger,Signed timestamped tx appended
+223,T5,SOC Dispatch,JSON forensic report sent to SOC
+227,T1,Port Isolation,DROP all packets from DEV_003
+227,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+227,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+227,T4,Forensics Ledger,Signed timestamped tx appended
+227,T5,SOC Dispatch,JSON forensic report sent to SOC
+254,T1,Port Isolation,DROP all packets from DEV_002
+254,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+254,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+254,T4,Forensics Ledger,Signed timestamped tx appended
+254,T5,SOC Dispatch,JSON forensic report sent to SOC
+281,T1,Port Isolation,DROP all packets from DEV_001
+281,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+281,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+281,T4,Forensics Ledger,Signed timestamped tx appended
+281,T5,SOC Dispatch,JSON forensic report sent to SOC
+285,T1,Port Isolation,DROP all packets from DEV_005
+285,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+285,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+285,T4,Forensics Ledger,Signed timestamped tx appended
+285,T5,SOC Dispatch,JSON forensic report sent to SOC
+296,T1,Port Isolation,DROP all packets from DEV_002
+296,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+296,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+296,T4,Forensics Ledger,Signed timestamped tx appended
+296,T5,SOC Dispatch,JSON forensic report sent to SOC
+332,T1,Port Isolation,DROP all packets from DEV_003
+332,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+332,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+332,T4,Forensics Ledger,Signed timestamped tx appended
+332,T5,SOC Dispatch,JSON forensic report sent to SOC
+341,T1,Port Isolation,DROP all packets from DEV_005
+341,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+341,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+341,T4,Forensics Ledger,Signed timestamped tx appended
+341,T5,SOC Dispatch,JSON forensic report sent to SOC
+343,T1,Port Isolation,DROP all packets from DEV_000
+343,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+343,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+343,T4,Forensics Ledger,Signed timestamped tx appended
+343,T5,SOC Dispatch,JSON forensic report sent to SOC
+356,T1,Port Isolation,DROP all packets from DEV_006
+356,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+356,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+356,T4,Forensics Ledger,Signed timestamped tx appended
+356,T5,SOC Dispatch,JSON forensic report sent to SOC
+360,T1,Port Isolation,DROP all packets from DEV_003
+360,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+360,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+360,T4,Forensics Ledger,Signed timestamped tx appended
+360,T5,SOC Dispatch,JSON forensic report sent to SOC
+404,T1,Port Isolation,DROP all packets from DEV_005
+404,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+404,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+404,T4,Forensics Ledger,Signed timestamped tx appended
+404,T5,SOC Dispatch,JSON forensic report sent to SOC
+427,T1,Port Isolation,DROP all packets from DEV_000
+427,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+427,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+427,T4,Forensics Ledger,Signed timestamped tx appended
+427,T5,SOC Dispatch,JSON forensic report sent to SOC
+434,T1,Port Isolation,DROP all packets from DEV_000
+434,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+434,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+434,T4,Forensics Ledger,Signed timestamped tx appended
+434,T5,SOC Dispatch,JSON forensic report sent to SOC
+453,T1,Port Isolation,DROP all packets from DEV_005
+453,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+453,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+453,T4,Forensics Ledger,Signed timestamped tx appended
+453,T5,SOC Dispatch,JSON forensic report sent to SOC
+470,T1,Port Isolation,DROP all packets from DEV_001
+470,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+470,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+470,T4,Forensics Ledger,Signed timestamped tx appended
+470,T5,SOC Dispatch,JSON forensic report sent to SOC
+474,T1,Port Isolation,DROP all packets from DEV_005
+474,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+474,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+474,T4,Forensics Ledger,Signed timestamped tx appended
+474,T5,SOC Dispatch,JSON forensic report sent to SOC
+496,T1,Port Isolation,DROP all packets from DEV_006
+496,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+496,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+496,T4,Forensics Ledger,Signed timestamped tx appended
+496,T5,SOC Dispatch,JSON forensic report sent to SOC
+525,T1,Port Isolation,DROP all packets from DEV_000
+525,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+525,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+525,T4,Forensics Ledger,Signed timestamped tx appended
+525,T5,SOC Dispatch,JSON forensic report sent to SOC
+535,T1,Port Isolation,DROP all packets from DEV_003
+535,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+535,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+535,T4,Forensics Ledger,Signed timestamped tx appended
+535,T5,SOC Dispatch,JSON forensic report sent to SOC
+548,T1,Port Isolation,DROP all packets from DEV_002
+548,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+548,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+548,T4,Forensics Ledger,Signed timestamped tx appended
+548,T5,SOC Dispatch,JSON forensic report sent to SOC
+572,T1,Port Isolation,DROP all packets from DEV_005
+572,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+572,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+572,T4,Forensics Ledger,Signed timestamped tx appended
+572,T5,SOC Dispatch,JSON forensic report sent to SOC
+593,T1,Port Isolation,DROP all packets from DEV_005
+593,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+593,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+593,T4,Forensics Ledger,Signed timestamped tx appended
+593,T5,SOC Dispatch,JSON forensic report sent to SOC
+607,T1,Port Isolation,DROP all packets from DEV_005
+607,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+607,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+607,T4,Forensics Ledger,Signed timestamped tx appended
+607,T5,SOC Dispatch,JSON forensic report sent to SOC
+609,T1,Port Isolation,DROP all packets from DEV_000
+609,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+609,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+609,T4,Forensics Ledger,Signed timestamped tx appended
+609,T5,SOC Dispatch,JSON forensic report sent to SOC
+612,T1,Port Isolation,DROP all packets from DEV_003
+612,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+612,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+612,T4,Forensics Ledger,Signed timestamped tx appended
+612,T5,SOC Dispatch,JSON forensic report sent to SOC
+655,T1,Port Isolation,DROP all packets from DEV_004
+655,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+655,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+655,T4,Forensics Ledger,Signed timestamped tx appended
+655,T5,SOC Dispatch,JSON forensic report sent to SOC
+664,T1,Port Isolation,DROP all packets from DEV_006
+664,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+664,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+664,T4,Forensics Ledger,Signed timestamped tx appended
+664,T5,SOC Dispatch,JSON forensic report sent to SOC
+687,T1,Port Isolation,DROP all packets from DEV_001
+687,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+687,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+687,T4,Forensics Ledger,Signed timestamped tx appended
+687,T5,SOC Dispatch,JSON forensic report sent to SOC
+698,T1,Port Isolation,DROP all packets from DEV_005
+698,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+698,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+698,T4,Forensics Ledger,Signed timestamped tx appended
+698,T5,SOC Dispatch,JSON forensic report sent to SOC
+702,T1,Port Isolation,DROP all packets from DEV_002
+702,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+702,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+702,T4,Forensics Ledger,Signed timestamped tx appended
+702,T5,SOC Dispatch,JSON forensic report sent to SOC
+712,T1,Port Isolation,DROP all packets from DEV_005
+712,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+712,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+712,T4,Forensics Ledger,Signed timestamped tx appended
+712,T5,SOC Dispatch,JSON forensic report sent to SOC
+724,T1,Port Isolation,DROP all packets from DEV_003
+724,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+724,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+724,T4,Forensics Ledger,Signed timestamped tx appended
+724,T5,SOC Dispatch,JSON forensic report sent to SOC
+731,T1,Port Isolation,DROP all packets from DEV_003
+731,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+731,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+731,T4,Forensics Ledger,Signed timestamped tx appended
+731,T5,SOC Dispatch,JSON forensic report sent to SOC
+788,T1,Port Isolation,DROP all packets from DEV_004
+788,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+788,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+788,T4,Forensics Ledger,Signed timestamped tx appended
+788,T5,SOC Dispatch,JSON forensic report sent to SOC
+813,T1,Port Isolation,DROP all packets from DEV_001
+813,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+813,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+813,T4,Forensics Ledger,Signed timestamped tx appended
+813,T5,SOC Dispatch,JSON forensic report sent to SOC
+819,T1,Port Isolation,DROP all packets from DEV_000
+819,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+819,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+819,T4,Forensics Ledger,Signed timestamped tx appended
+819,T5,SOC Dispatch,JSON forensic report sent to SOC
+822,T1,Port Isolation,DROP all packets from DEV_003
+822,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+822,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+822,T4,Forensics Ledger,Signed timestamped tx appended
+822,T5,SOC Dispatch,JSON forensic report sent to SOC
+827,T1,Port Isolation,DROP all packets from DEV_001
+827,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+827,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+827,T4,Forensics Ledger,Signed timestamped tx appended
+827,T5,SOC Dispatch,JSON forensic report sent to SOC
+866,T1,Port Isolation,DROP all packets from DEV_005
+866,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+866,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+866,T4,Forensics Ledger,Signed timestamped tx appended
+866,T5,SOC Dispatch,JSON forensic report sent to SOC
+872,T1,Port Isolation,DROP all packets from DEV_004
+872,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+872,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+872,T4,Forensics Ledger,Signed timestamped tx appended
+872,T5,SOC Dispatch,JSON forensic report sent to SOC
+878,T1,Port Isolation,DROP all packets from DEV_003
+878,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+878,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+878,T4,Forensics Ledger,Signed timestamped tx appended
+878,T5,SOC Dispatch,JSON forensic report sent to SOC
+916,T1,Port Isolation,DROP all packets from DEV_006
+916,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+916,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+916,T4,Forensics Ledger,Signed timestamped tx appended
+916,T5,SOC Dispatch,JSON forensic report sent to SOC
+935,T1,Port Isolation,DROP all packets from DEV_004
+935,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+935,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+935,T4,Forensics Ledger,Signed timestamped tx appended
+935,T5,SOC Dispatch,JSON forensic report sent to SOC
+1026,T1,Port Isolation,DROP all packets from DEV_004
+1026,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+1026,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+1026,T4,Forensics Ledger,Signed timestamped tx appended
+1026,T5,SOC Dispatch,JSON forensic report sent to SOC
+1030,T1,Port Isolation,DROP all packets from DEV_001
+1030,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1030,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1030,T4,Forensics Ledger,Signed timestamped tx appended
+1030,T5,SOC Dispatch,JSON forensic report sent to SOC
+1047,T1,Port Isolation,DROP all packets from DEV_004
+1047,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+1047,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+1047,T4,Forensics Ledger,Signed timestamped tx appended
+1047,T5,SOC Dispatch,JSON forensic report sent to SOC
+1054,T1,Port Isolation,DROP all packets from DEV_004
+1054,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+1054,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+1054,T4,Forensics Ledger,Signed timestamped tx appended
+1054,T5,SOC Dispatch,JSON forensic report sent to SOC
+1106,T1,Port Isolation,DROP all packets from DEV_000
+1106,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1106,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1106,T4,Forensics Ledger,Signed timestamped tx appended
+1106,T5,SOC Dispatch,JSON forensic report sent to SOC
+1109,T1,Port Isolation,DROP all packets from DEV_003
+1109,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1109,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1109,T4,Forensics Ledger,Signed timestamped tx appended
+1109,T5,SOC Dispatch,JSON forensic report sent to SOC
+1121,T1,Port Isolation,DROP all packets from DEV_001
+1121,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1121,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1121,T4,Forensics Ledger,Signed timestamped tx appended
+1121,T5,SOC Dispatch,JSON forensic report sent to SOC
+1135,T1,Port Isolation,DROP all packets from DEV_001
+1135,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1135,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1135,T4,Forensics Ledger,Signed timestamped tx appended
+1135,T5,SOC Dispatch,JSON forensic report sent to SOC
+1150,T1,Port Isolation,DROP all packets from DEV_002
+1150,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+1150,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+1150,T4,Forensics Ledger,Signed timestamped tx appended
+1150,T5,SOC Dispatch,JSON forensic report sent to SOC
+1176,T1,Port Isolation,DROP all packets from DEV_000
+1176,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1176,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1176,T4,Forensics Ledger,Signed timestamped tx appended
+1176,T5,SOC Dispatch,JSON forensic report sent to SOC
+1196,T1,Port Isolation,DROP all packets from DEV_006
+1196,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1196,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1196,T4,Forensics Ledger,Signed timestamped tx appended
+1196,T5,SOC Dispatch,JSON forensic report sent to SOC
+1216,T1,Port Isolation,DROP all packets from DEV_005
+1216,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1216,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1216,T4,Forensics Ledger,Signed timestamped tx appended
+1216,T5,SOC Dispatch,JSON forensic report sent to SOC
+1240,T1,Port Isolation,DROP all packets from DEV_001
+1240,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1240,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1240,T4,Forensics Ledger,Signed timestamped tx appended
+1240,T5,SOC Dispatch,JSON forensic report sent to SOC
+1244,T1,Port Isolation,DROP all packets from DEV_005
+1244,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1244,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1244,T4,Forensics Ledger,Signed timestamped tx appended
+1244,T5,SOC Dispatch,JSON forensic report sent to SOC
+1271,T1,Port Isolation,DROP all packets from DEV_004
+1271,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+1271,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+1271,T4,Forensics Ledger,Signed timestamped tx appended
+1271,T5,SOC Dispatch,JSON forensic report sent to SOC
+1319,T1,Port Isolation,DROP all packets from DEV_003
+1319,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1319,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1319,T4,Forensics Ledger,Signed timestamped tx appended
+1319,T5,SOC Dispatch,JSON forensic report sent to SOC
+1361,T1,Port Isolation,DROP all packets from DEV_003
+1361,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1361,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1361,T4,Forensics Ledger,Signed timestamped tx appended
+1361,T5,SOC Dispatch,JSON forensic report sent to SOC
+1376,T1,Port Isolation,DROP all packets from DEV_004
+1376,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+1376,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+1376,T4,Forensics Ledger,Signed timestamped tx appended
+1376,T5,SOC Dispatch,JSON forensic report sent to SOC
+1377,T1,Port Isolation,DROP all packets from DEV_005
+1377,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1377,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1377,T4,Forensics Ledger,Signed timestamped tx appended
+1377,T5,SOC Dispatch,JSON forensic report sent to SOC
+1405,T1,Port Isolation,DROP all packets from DEV_005
+1405,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1405,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1405,T4,Forensics Ledger,Signed timestamped tx appended
+1405,T5,SOC Dispatch,JSON forensic report sent to SOC
+1435,T1,Port Isolation,DROP all packets from DEV_000
+1435,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1435,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1435,T4,Forensics Ledger,Signed timestamped tx appended
+1435,T5,SOC Dispatch,JSON forensic report sent to SOC
+1447,T1,Port Isolation,DROP all packets from DEV_005
+1447,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1447,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1447,T4,Forensics Ledger,Signed timestamped tx appended
+1447,T5,SOC Dispatch,JSON forensic report sent to SOC
+1455,T1,Port Isolation,DROP all packets from DEV_006
+1455,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1455,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1455,T4,Forensics Ledger,Signed timestamped tx appended
+1455,T5,SOC Dispatch,JSON forensic report sent to SOC
+1483,T1,Port Isolation,DROP all packets from DEV_006
+1483,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1483,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1483,T4,Forensics Ledger,Signed timestamped tx appended
+1483,T5,SOC Dispatch,JSON forensic report sent to SOC
+1486,T1,Port Isolation,DROP all packets from DEV_002
+1486,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+1486,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+1486,T4,Forensics Ledger,Signed timestamped tx appended
+1486,T5,SOC Dispatch,JSON forensic report sent to SOC
+1491,T1,Port Isolation,DROP all packets from DEV_000
+1491,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1491,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1491,T4,Forensics Ledger,Signed timestamped tx appended
+1491,T5,SOC Dispatch,JSON forensic report sent to SOC
+1497,T1,Port Isolation,DROP all packets from DEV_006
+1497,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1497,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1497,T4,Forensics Ledger,Signed timestamped tx appended
+1497,T5,SOC Dispatch,JSON forensic report sent to SOC
+1501,T1,Port Isolation,DROP all packets from DEV_003
+1501,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1501,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1501,T4,Forensics Ledger,Signed timestamped tx appended
+1501,T5,SOC Dispatch,JSON forensic report sent to SOC
+1513,T1,Port Isolation,DROP all packets from DEV_001
+1513,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1513,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1513,T4,Forensics Ledger,Signed timestamped tx appended
+1513,T5,SOC Dispatch,JSON forensic report sent to SOC
+1527,T1,Port Isolation,DROP all packets from DEV_001
+1527,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1527,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1527,T4,Forensics Ledger,Signed timestamped tx appended
+1527,T5,SOC Dispatch,JSON forensic report sent to SOC
+1559,T1,Port Isolation,DROP all packets from DEV_005
+1559,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1559,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1559,T4,Forensics Ledger,Signed timestamped tx appended
+1559,T5,SOC Dispatch,JSON forensic report sent to SOC
+1563,T1,Port Isolation,DROP all packets from DEV_002
+1563,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+1563,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+1563,T4,Forensics Ledger,Signed timestamped tx appended
+1563,T5,SOC Dispatch,JSON forensic report sent to SOC
+1568,T1,Port Isolation,DROP all packets from DEV_000
+1568,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1568,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1568,T4,Forensics Ledger,Signed timestamped tx appended
+1568,T5,SOC Dispatch,JSON forensic report sent to SOC
+1601,T1,Port Isolation,DROP all packets from DEV_005
+1601,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+1601,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+1601,T4,Forensics Ledger,Signed timestamped tx appended
+1601,T5,SOC Dispatch,JSON forensic report sent to SOC
+1611,T1,Port Isolation,DROP all packets from DEV_001
+1611,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1611,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1611,T4,Forensics Ledger,Signed timestamped tx appended
+1611,T5,SOC Dispatch,JSON forensic report sent to SOC
+1616,T1,Port Isolation,DROP all packets from DEV_006
+1616,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1616,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1616,T4,Forensics Ledger,Signed timestamped tx appended
+1616,T5,SOC Dispatch,JSON forensic report sent to SOC
+1618,T1,Port Isolation,DROP all packets from DEV_001
+1618,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1618,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1618,T4,Forensics Ledger,Signed timestamped tx appended
+1618,T5,SOC Dispatch,JSON forensic report sent to SOC
+1623,T1,Port Isolation,DROP all packets from DEV_006
+1623,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1623,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1623,T4,Forensics Ledger,Signed timestamped tx appended
+1623,T5,SOC Dispatch,JSON forensic report sent to SOC
+1651,T1,Port Isolation,DROP all packets from DEV_006
+1651,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+1651,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+1651,T4,Forensics Ledger,Signed timestamped tx appended
+1651,T5,SOC Dispatch,JSON forensic report sent to SOC
+1667,T1,Port Isolation,DROP all packets from DEV_001
+1667,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1667,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1667,T4,Forensics Ledger,Signed timestamped tx appended
+1667,T5,SOC Dispatch,JSON forensic report sent to SOC
+1680,T1,Port Isolation,DROP all packets from DEV_000
+1680,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1680,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1680,T4,Forensics Ledger,Signed timestamped tx appended
+1680,T5,SOC Dispatch,JSON forensic report sent to SOC
+1696,T1,Port Isolation,DROP all packets from DEV_002
+1696,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+1696,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+1696,T4,Forensics Ledger,Signed timestamped tx appended
+1696,T5,SOC Dispatch,JSON forensic report sent to SOC
+1773,T1,Port Isolation,DROP all packets from DEV_002
+1773,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+1773,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+1773,T4,Forensics Ledger,Signed timestamped tx appended
+1773,T5,SOC Dispatch,JSON forensic report sent to SOC
+1806,T1,Port Isolation,DROP all packets from DEV_000
+1806,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1806,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1806,T4,Forensics Ledger,Signed timestamped tx appended
+1806,T5,SOC Dispatch,JSON forensic report sent to SOC
+1841,T1,Port Isolation,DROP all packets from DEV_000
+1841,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+1841,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+1841,T4,Forensics Ledger,Signed timestamped tx appended
+1841,T5,SOC Dispatch,JSON forensic report sent to SOC
+1857,T1,Port Isolation,DROP all packets from DEV_002
+1857,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+1857,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+1857,T4,Forensics Ledger,Signed timestamped tx appended
+1857,T5,SOC Dispatch,JSON forensic report sent to SOC
+1863,T1,Port Isolation,DROP all packets from DEV_001
+1863,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1863,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1863,T4,Forensics Ledger,Signed timestamped tx appended
+1863,T5,SOC Dispatch,JSON forensic report sent to SOC
+1879,T1,Port Isolation,DROP all packets from DEV_003
+1879,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1879,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1879,T4,Forensics Ledger,Signed timestamped tx appended
+1879,T5,SOC Dispatch,JSON forensic report sent to SOC
+1891,T1,Port Isolation,DROP all packets from DEV_001
+1891,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1891,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1891,T4,Forensics Ledger,Signed timestamped tx appended
+1891,T5,SOC Dispatch,JSON forensic report sent to SOC
+1893,T1,Port Isolation,DROP all packets from DEV_003
+1893,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1893,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1893,T4,Forensics Ledger,Signed timestamped tx appended
+1893,T5,SOC Dispatch,JSON forensic report sent to SOC
+1898,T1,Port Isolation,DROP all packets from DEV_001
+1898,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1898,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1898,T4,Forensics Ledger,Signed timestamped tx appended
+1898,T5,SOC Dispatch,JSON forensic report sent to SOC
+1921,T1,Port Isolation,DROP all packets from DEV_003
+1921,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+1921,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+1921,T4,Forensics Ledger,Signed timestamped tx appended
+1921,T5,SOC Dispatch,JSON forensic report sent to SOC
+1926,T1,Port Isolation,DROP all packets from DEV_001
+1926,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1926,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1926,T4,Forensics Ledger,Signed timestamped tx appended
+1926,T5,SOC Dispatch,JSON forensic report sent to SOC
+1961,T1,Port Isolation,DROP all packets from DEV_001
+1961,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+1961,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+1961,T4,Forensics Ledger,Signed timestamped tx appended
+1961,T5,SOC Dispatch,JSON forensic report sent to SOC
+2003,T1,Port Isolation,DROP all packets from DEV_001
+2003,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+2003,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+2003,T4,Forensics Ledger,Signed timestamped tx appended
+2003,T5,SOC Dispatch,JSON forensic report sent to SOC
+2021,T1,Port Isolation,DROP all packets from DEV_005
+2021,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+2021,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+2021,T4,Forensics Ledger,Signed timestamped tx appended
+2021,T5,SOC Dispatch,JSON forensic report sent to SOC
+2032,T1,Port Isolation,DROP all packets from DEV_002
+2032,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+2032,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+2032,T4,Forensics Ledger,Signed timestamped tx appended
+2032,T5,SOC Dispatch,JSON forensic report sent to SOC
+2135,T1,Port Isolation,DROP all packets from DEV_000
+2135,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+2135,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+2135,T4,Forensics Ledger,Signed timestamped tx appended
+2135,T5,SOC Dispatch,JSON forensic report sent to SOC
+2208,T1,Port Isolation,DROP all packets from DEV_003
+2208,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+2208,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+2208,T4,Forensics Ledger,Signed timestamped tx appended
+2208,T5,SOC Dispatch,JSON forensic report sent to SOC
+2221,T1,Port Isolation,DROP all packets from DEV_002
+2221,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+2221,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+2221,T4,Forensics Ledger,Signed timestamped tx appended
+2221,T5,SOC Dispatch,JSON forensic report sent to SOC
+2241,T1,Port Isolation,DROP all packets from DEV_001
+2241,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+2241,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+2241,T4,Forensics Ledger,Signed timestamped tx appended
+2241,T5,SOC Dispatch,JSON forensic report sent to SOC
+2244,T1,Port Isolation,DROP all packets from DEV_004
+2244,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+2244,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+2244,T4,Forensics Ledger,Signed timestamped tx appended
+2244,T5,SOC Dispatch,JSON forensic report sent to SOC
+2349,T1,Port Isolation,DROP all packets from DEV_004
+2349,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+2349,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+2349,T4,Forensics Ledger,Signed timestamped tx appended
+2349,T5,SOC Dispatch,JSON forensic report sent to SOC
+2367,T1,Port Isolation,DROP all packets from DEV_001
+2367,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+2367,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+2367,T4,Forensics Ledger,Signed timestamped tx appended
+2367,T5,SOC Dispatch,JSON forensic report sent to SOC
+2393,T1,Port Isolation,DROP all packets from DEV_006
+2393,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+2393,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+2393,T4,Forensics Ledger,Signed timestamped tx appended
+2393,T5,SOC Dispatch,JSON forensic report sent to SOC
+2403,T1,Port Isolation,DROP all packets from DEV_002
+2403,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+2403,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+2403,T4,Forensics Ledger,Signed timestamped tx appended
+2403,T5,SOC Dispatch,JSON forensic report sent to SOC
+2407,T1,Port Isolation,DROP all packets from DEV_006
+2407,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+2407,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+2407,T4,Forensics Ledger,Signed timestamped tx appended
+2407,T5,SOC Dispatch,JSON forensic report sent to SOC
+2421,T1,Port Isolation,DROP all packets from DEV_006
+2421,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+2421,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+2421,T4,Forensics Ledger,Signed timestamped tx appended
+2421,T5,SOC Dispatch,JSON forensic report sent to SOC
+2470,T1,Port Isolation,DROP all packets from DEV_006
+2470,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+2470,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+2470,T4,Forensics Ledger,Signed timestamped tx appended
+2470,T5,SOC Dispatch,JSON forensic report sent to SOC
+2487,T1,Port Isolation,DROP all packets from DEV_002
+2487,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+2487,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+2487,T4,Forensics Ledger,Signed timestamped tx appended
+2487,T5,SOC Dispatch,JSON forensic report sent to SOC
+2499,T1,Port Isolation,DROP all packets from DEV_000
+2499,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+2499,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+2499,T4,Forensics Ledger,Signed timestamped tx appended
+2499,T5,SOC Dispatch,JSON forensic report sent to SOC
+2508,T1,Port Isolation,DROP all packets from DEV_002
+2508,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+2508,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+2508,T4,Forensics Ledger,Signed timestamped tx appended
+2508,T5,SOC Dispatch,JSON forensic report sent to SOC
+2538,T1,Port Isolation,DROP all packets from DEV_004
+2538,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+2538,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+2538,T4,Forensics Ledger,Signed timestamped tx appended
+2538,T5,SOC Dispatch,JSON forensic report sent to SOC
+2571,T1,Port Isolation,DROP all packets from DEV_002
+2571,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+2571,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+2571,T4,Forensics Ledger,Signed timestamped tx appended
+2571,T5,SOC Dispatch,JSON forensic report sent to SOC
+2575,T1,Port Isolation,DROP all packets from DEV_006
+2575,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+2575,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+2575,T4,Forensics Ledger,Signed timestamped tx appended
+2575,T5,SOC Dispatch,JSON forensic report sent to SOC
+2580,T1,Port Isolation,DROP all packets from DEV_004
+2580,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+2580,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+2580,T4,Forensics Ledger,Signed timestamped tx appended
+2580,T5,SOC Dispatch,JSON forensic report sent to SOC
+2618,T1,Port Isolation,DROP all packets from DEV_000
+2618,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+2618,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+2618,T4,Forensics Ledger,Signed timestamped tx appended
+2618,T5,SOC Dispatch,JSON forensic report sent to SOC
+2632,T1,Port Isolation,DROP all packets from DEV_000
+2632,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+2632,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+2632,T4,Forensics Ledger,Signed timestamped tx appended
+2632,T5,SOC Dispatch,JSON forensic report sent to SOC
+2644,T1,Port Isolation,DROP all packets from DEV_005
+2644,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+2644,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+2644,T4,Forensics Ledger,Signed timestamped tx appended
+2644,T5,SOC Dispatch,JSON forensic report sent to SOC
+2649,T1,Port Isolation,DROP all packets from DEV_003
+2649,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+2649,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+2649,T4,Forensics Ledger,Signed timestamped tx appended
+2649,T5,SOC Dispatch,JSON forensic report sent to SOC
+2663,T1,Port Isolation,DROP all packets from DEV_003
+2663,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+2663,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+2663,T4,Forensics Ledger,Signed timestamped tx appended
+2663,T5,SOC Dispatch,JSON forensic report sent to SOC
+2763,T1,Port Isolation,DROP all packets from DEV_005
+2763,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+2763,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+2763,T4,Forensics Ledger,Signed timestamped tx appended
+2763,T5,SOC Dispatch,JSON forensic report sent to SOC
+2782,T1,Port Isolation,DROP all packets from DEV_003
+2782,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+2782,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+2782,T4,Forensics Ledger,Signed timestamped tx appended
+2782,T5,SOC Dispatch,JSON forensic report sent to SOC
+2784,T1,Port Isolation,DROP all packets from DEV_005
+2784,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+2784,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+2784,T4,Forensics Ledger,Signed timestamped tx appended
+2784,T5,SOC Dispatch,JSON forensic report sent to SOC
+2864,T1,Port Isolation,DROP all packets from DEV_001
+2864,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+2864,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+2864,T4,Forensics Ledger,Signed timestamped tx appended
+2864,T5,SOC Dispatch,JSON forensic report sent to SOC
+2870,T1,Port Isolation,DROP all packets from DEV_000
+2870,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+2870,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+2870,T4,Forensics Ledger,Signed timestamped tx appended
+2870,T5,SOC Dispatch,JSON forensic report sent to SOC
+2905,T1,Port Isolation,DROP all packets from DEV_000
+2905,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+2905,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+2905,T4,Forensics Ledger,Signed timestamped tx appended
+2905,T5,SOC Dispatch,JSON forensic report sent to SOC
+2938,T1,Port Isolation,DROP all packets from DEV_005
+2938,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+2938,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+2938,T4,Forensics Ledger,Signed timestamped tx appended
+2938,T5,SOC Dispatch,JSON forensic report sent to SOC
+2948,T1,Port Isolation,DROP all packets from DEV_001
+2948,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+2948,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+2948,T4,Forensics Ledger,Signed timestamped tx appended
+2948,T5,SOC Dispatch,JSON forensic report sent to SOC
+2988,T1,Port Isolation,DROP all packets from DEV_006
+2988,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+2988,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+2988,T4,Forensics Ledger,Signed timestamped tx appended
+2988,T5,SOC Dispatch,JSON forensic report sent to SOC
+2999,T1,Port Isolation,DROP all packets from DEV_003
+2999,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+2999,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+2999,T4,Forensics Ledger,Signed timestamped tx appended
+2999,T5,SOC Dispatch,JSON forensic report sent to SOC
+3018,T1,Port Isolation,DROP all packets from DEV_001
+3018,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3018,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3018,T4,Forensics Ledger,Signed timestamped tx appended
+3018,T5,SOC Dispatch,JSON forensic report sent to SOC
+3056,T1,Port Isolation,DROP all packets from DEV_004
+3056,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3056,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3056,T4,Forensics Ledger,Signed timestamped tx appended
+3056,T5,SOC Dispatch,JSON forensic report sent to SOC
+3069,T1,Port Isolation,DROP all packets from DEV_003
+3069,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3069,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3069,T4,Forensics Ledger,Signed timestamped tx appended
+3069,T5,SOC Dispatch,JSON forensic report sent to SOC
+3103,T1,Port Isolation,DROP all packets from DEV_002
+3103,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+3103,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+3103,T4,Forensics Ledger,Signed timestamped tx appended
+3103,T5,SOC Dispatch,JSON forensic report sent to SOC
+3133,T1,Port Isolation,DROP all packets from DEV_004
+3133,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3133,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3133,T4,Forensics Ledger,Signed timestamped tx appended
+3133,T5,SOC Dispatch,JSON forensic report sent to SOC
+3140,T1,Port Isolation,DROP all packets from DEV_004
+3140,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3140,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3140,T4,Forensics Ledger,Signed timestamped tx appended
+3140,T5,SOC Dispatch,JSON forensic report sent to SOC
+3147,T1,Port Isolation,DROP all packets from DEV_004
+3147,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3147,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3147,T4,Forensics Ledger,Signed timestamped tx appended
+3147,T5,SOC Dispatch,JSON forensic report sent to SOC
+3151,T1,Port Isolation,DROP all packets from DEV_001
+3151,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3151,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3151,T4,Forensics Ledger,Signed timestamped tx appended
+3151,T5,SOC Dispatch,JSON forensic report sent to SOC
+3190,T1,Port Isolation,DROP all packets from DEV_005
+3190,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3190,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3190,T4,Forensics Ledger,Signed timestamped tx appended
+3190,T5,SOC Dispatch,JSON forensic report sent to SOC
+3211,T1,Port Isolation,DROP all packets from DEV_005
+3211,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3211,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3211,T4,Forensics Ledger,Signed timestamped tx appended
+3211,T5,SOC Dispatch,JSON forensic report sent to SOC
+3218,T1,Port Isolation,DROP all packets from DEV_005
+3218,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3218,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3218,T4,Forensics Ledger,Signed timestamped tx appended
+3218,T5,SOC Dispatch,JSON forensic report sent to SOC
+3220,T1,Port Isolation,DROP all packets from DEV_000
+3220,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+3220,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+3220,T4,Forensics Ledger,Signed timestamped tx appended
+3220,T5,SOC Dispatch,JSON forensic report sent to SOC
+3238,T1,Port Isolation,DROP all packets from DEV_004
+3238,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3238,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3238,T4,Forensics Ledger,Signed timestamped tx appended
+3238,T5,SOC Dispatch,JSON forensic report sent to SOC
+3247,T1,Port Isolation,DROP all packets from DEV_006
+3247,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+3247,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+3247,T4,Forensics Ledger,Signed timestamped tx appended
+3247,T5,SOC Dispatch,JSON forensic report sent to SOC
+3253,T1,Port Isolation,DROP all packets from DEV_005
+3253,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3253,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3253,T4,Forensics Ledger,Signed timestamped tx appended
+3253,T5,SOC Dispatch,JSON forensic report sent to SOC
+3263,T1,Port Isolation,DROP all packets from DEV_001
+3263,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3263,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3263,T4,Forensics Ledger,Signed timestamped tx appended
+3263,T5,SOC Dispatch,JSON forensic report sent to SOC
+3266,T1,Port Isolation,DROP all packets from DEV_004
+3266,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3266,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3266,T4,Forensics Ledger,Signed timestamped tx appended
+3266,T5,SOC Dispatch,JSON forensic report sent to SOC
+3281,T1,Port Isolation,DROP all packets from DEV_005
+3281,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3281,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3281,T4,Forensics Ledger,Signed timestamped tx appended
+3281,T5,SOC Dispatch,JSON forensic report sent to SOC
+3315,T1,Port Isolation,DROP all packets from DEV_004
+3315,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3315,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3315,T4,Forensics Ledger,Signed timestamped tx appended
+3315,T5,SOC Dispatch,JSON forensic report sent to SOC
+3372,T1,Port Isolation,DROP all packets from DEV_005
+3372,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3372,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3372,T4,Forensics Ledger,Signed timestamped tx appended
+3372,T5,SOC Dispatch,JSON forensic report sent to SOC
+3376,T1,Port Isolation,DROP all packets from DEV_002
+3376,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+3376,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+3376,T4,Forensics Ledger,Signed timestamped tx appended
+3376,T5,SOC Dispatch,JSON forensic report sent to SOC
+3379,T1,Port Isolation,DROP all packets from DEV_005
+3379,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3379,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3379,T4,Forensics Ledger,Signed timestamped tx appended
+3379,T5,SOC Dispatch,JSON forensic report sent to SOC
+3386,T1,Port Isolation,DROP all packets from DEV_005
+3386,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3386,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3386,T4,Forensics Ledger,Signed timestamped tx appended
+3386,T5,SOC Dispatch,JSON forensic report sent to SOC
+3404,T1,Port Isolation,DROP all packets from DEV_002
+3404,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+3404,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+3404,T4,Forensics Ledger,Signed timestamped tx appended
+3404,T5,SOC Dispatch,JSON forensic report sent to SOC
+3412,T1,Port Isolation,DROP all packets from DEV_003
+3412,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3412,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3412,T4,Forensics Ledger,Signed timestamped tx appended
+3412,T5,SOC Dispatch,JSON forensic report sent to SOC
+3482,T1,Port Isolation,DROP all packets from DEV_003
+3482,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3482,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3482,T4,Forensics Ledger,Signed timestamped tx appended
+3482,T5,SOC Dispatch,JSON forensic report sent to SOC
+3486,T1,Port Isolation,DROP all packets from DEV_000
+3486,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+3486,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+3486,T4,Forensics Ledger,Signed timestamped tx appended
+3486,T5,SOC Dispatch,JSON forensic report sent to SOC
+3494,T1,Port Isolation,DROP all packets from DEV_001
+3494,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3494,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3494,T4,Forensics Ledger,Signed timestamped tx appended
+3494,T5,SOC Dispatch,JSON forensic report sent to SOC
+3510,T1,Port Isolation,DROP all packets from DEV_003
+3510,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3510,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3510,T4,Forensics Ledger,Signed timestamped tx appended
+3510,T5,SOC Dispatch,JSON forensic report sent to SOC
+3647,T1,Port Isolation,DROP all packets from DEV_000
+3647,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+3647,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+3647,T4,Forensics Ledger,Signed timestamped tx appended
+3647,T5,SOC Dispatch,JSON forensic report sent to SOC
+3659,T1,Port Isolation,DROP all packets from DEV_005
+3659,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3659,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3659,T4,Forensics Ledger,Signed timestamped tx appended
+3659,T5,SOC Dispatch,JSON forensic report sent to SOC
+3673,T1,Port Isolation,DROP all packets from DEV_005
+3673,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+3673,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+3673,T4,Forensics Ledger,Signed timestamped tx appended
+3673,T5,SOC Dispatch,JSON forensic report sent to SOC
+3675,T1,Port Isolation,DROP all packets from DEV_000
+3675,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+3675,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+3675,T4,Forensics Ledger,Signed timestamped tx appended
+3675,T5,SOC Dispatch,JSON forensic report sent to SOC
+3746,T1,Port Isolation,DROP all packets from DEV_001
+3746,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3746,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3746,T4,Forensics Ledger,Signed timestamped tx appended
+3746,T5,SOC Dispatch,JSON forensic report sent to SOC
+3748,T1,Port Isolation,DROP all packets from DEV_003
+3748,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3748,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3748,T4,Forensics Ledger,Signed timestamped tx appended
+3748,T5,SOC Dispatch,JSON forensic report sent to SOC
+3756,T1,Port Isolation,DROP all packets from DEV_004
+3756,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3756,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3756,T4,Forensics Ledger,Signed timestamped tx appended
+3756,T5,SOC Dispatch,JSON forensic report sent to SOC
+3791,T1,Port Isolation,DROP all packets from DEV_004
+3791,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3791,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3791,T4,Forensics Ledger,Signed timestamped tx appended
+3791,T5,SOC Dispatch,JSON forensic report sent to SOC
+3830,T1,Port Isolation,DROP all packets from DEV_001
+3830,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3830,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3830,T4,Forensics Ledger,Signed timestamped tx appended
+3830,T5,SOC Dispatch,JSON forensic report sent to SOC
+3867,T1,Port Isolation,DROP all packets from DEV_003
+3867,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3867,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3867,T4,Forensics Ledger,Signed timestamped tx appended
+3867,T5,SOC Dispatch,JSON forensic report sent to SOC
+3868,T1,Port Isolation,DROP all packets from DEV_004
+3868,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+3868,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+3868,T4,Forensics Ledger,Signed timestamped tx appended
+3868,T5,SOC Dispatch,JSON forensic report sent to SOC
+3871,T1,Port Isolation,DROP all packets from DEV_000
+3871,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+3871,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+3871,T4,Forensics Ledger,Signed timestamped tx appended
+3871,T5,SOC Dispatch,JSON forensic report sent to SOC
+3901,T1,Port Isolation,DROP all packets from DEV_002
+3901,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+3901,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+3901,T4,Forensics Ledger,Signed timestamped tx appended
+3901,T5,SOC Dispatch,JSON forensic report sent to SOC
+3914,T1,Port Isolation,DROP all packets from DEV_001
+3914,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+3914,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+3914,T4,Forensics Ledger,Signed timestamped tx appended
+3914,T5,SOC Dispatch,JSON forensic report sent to SOC
+3926,T1,Port Isolation,DROP all packets from DEV_006
+3926,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+3926,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+3926,T4,Forensics Ledger,Signed timestamped tx appended
+3926,T5,SOC Dispatch,JSON forensic report sent to SOC
+3958,T1,Port Isolation,DROP all packets from DEV_003
+3958,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+3958,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+3958,T4,Forensics Ledger,Signed timestamped tx appended
+3958,T5,SOC Dispatch,JSON forensic report sent to SOC
+3975,T1,Port Isolation,DROP all packets from DEV_006
+3975,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+3975,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+3975,T4,Forensics Ledger,Signed timestamped tx appended
+3975,T5,SOC Dispatch,JSON forensic report sent to SOC
+4002,T1,Port Isolation,DROP all packets from DEV_005
+4002,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4002,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4002,T4,Forensics Ledger,Signed timestamped tx appended
+4002,T5,SOC Dispatch,JSON forensic report sent to SOC
+4022,T1,Port Isolation,DROP all packets from DEV_004
+4022,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+4022,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+4022,T4,Forensics Ledger,Signed timestamped tx appended
+4022,T5,SOC Dispatch,JSON forensic report sent to SOC
+4059,T1,Port Isolation,DROP all packets from DEV_006
+4059,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+4059,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+4059,T4,Forensics Ledger,Signed timestamped tx appended
+4059,T5,SOC Dispatch,JSON forensic report sent to SOC
+4082,T1,Port Isolation,DROP all packets from DEV_001
+4082,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4082,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4082,T4,Forensics Ledger,Signed timestamped tx appended
+4082,T5,SOC Dispatch,JSON forensic report sent to SOC
+4091,T1,Port Isolation,DROP all packets from DEV_003
+4091,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4091,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4091,T4,Forensics Ledger,Signed timestamped tx appended
+4091,T5,SOC Dispatch,JSON forensic report sent to SOC
+4097,T1,Port Isolation,DROP all packets from DEV_002
+4097,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4097,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4097,T4,Forensics Ledger,Signed timestamped tx appended
+4097,T5,SOC Dispatch,JSON forensic report sent to SOC
+4138,T1,Port Isolation,DROP all packets from DEV_001
+4138,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4138,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4138,T4,Forensics Ledger,Signed timestamped tx appended
+4138,T5,SOC Dispatch,JSON forensic report sent to SOC
+4140,T1,Port Isolation,DROP all packets from DEV_003
+4140,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4140,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4140,T4,Forensics Ledger,Signed timestamped tx appended
+4140,T5,SOC Dispatch,JSON forensic report sent to SOC
+4161,T1,Port Isolation,DROP all packets from DEV_003
+4161,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4161,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4161,T4,Forensics Ledger,Signed timestamped tx appended
+4161,T5,SOC Dispatch,JSON forensic report sent to SOC
+4196,T1,Port Isolation,DROP all packets from DEV_003
+4196,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4196,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4196,T4,Forensics Ledger,Signed timestamped tx appended
+4196,T5,SOC Dispatch,JSON forensic report sent to SOC
+4220,T1,Port Isolation,DROP all packets from DEV_006
+4220,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+4220,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+4220,T4,Forensics Ledger,Signed timestamped tx appended
+4220,T5,SOC Dispatch,JSON forensic report sent to SOC
+4226,T1,Port Isolation,DROP all packets from DEV_005
+4226,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4226,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4226,T4,Forensics Ledger,Signed timestamped tx appended
+4226,T5,SOC Dispatch,JSON forensic report sent to SOC
+4230,T1,Port Isolation,DROP all packets from DEV_002
+4230,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4230,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4230,T4,Forensics Ledger,Signed timestamped tx appended
+4230,T5,SOC Dispatch,JSON forensic report sent to SOC
+4237,T1,Port Isolation,DROP all packets from DEV_002
+4237,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4237,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4237,T4,Forensics Ledger,Signed timestamped tx appended
+4237,T5,SOC Dispatch,JSON forensic report sent to SOC
+4285,T1,Port Isolation,DROP all packets from DEV_001
+4285,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4285,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4285,T4,Forensics Ledger,Signed timestamped tx appended
+4285,T5,SOC Dispatch,JSON forensic report sent to SOC
+4289,T1,Port Isolation,DROP all packets from DEV_005
+4289,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4289,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4289,T4,Forensics Ledger,Signed timestamped tx appended
+4289,T5,SOC Dispatch,JSON forensic report sent to SOC
+4297,T1,Port Isolation,DROP all packets from DEV_006
+4297,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+4297,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+4297,T4,Forensics Ledger,Signed timestamped tx appended
+4297,T5,SOC Dispatch,JSON forensic report sent to SOC
+4314,T1,Port Isolation,DROP all packets from DEV_002
+4314,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4314,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4314,T4,Forensics Ledger,Signed timestamped tx appended
+4314,T5,SOC Dispatch,JSON forensic report sent to SOC
+4318,T1,Port Isolation,DROP all packets from DEV_006
+4318,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+4318,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+4318,T4,Forensics Ledger,Signed timestamped tx appended
+4318,T5,SOC Dispatch,JSON forensic report sent to SOC
+4324,T1,Port Isolation,DROP all packets from DEV_005
+4324,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4324,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4324,T4,Forensics Ledger,Signed timestamped tx appended
+4324,T5,SOC Dispatch,JSON forensic report sent to SOC
+4334,T1,Port Isolation,DROP all packets from DEV_001
+4334,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4334,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4334,T4,Forensics Ledger,Signed timestamped tx appended
+4334,T5,SOC Dispatch,JSON forensic report sent to SOC
+4344,T1,Port Isolation,DROP all packets from DEV_004
+4344,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+4344,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+4344,T4,Forensics Ledger,Signed timestamped tx appended
+4344,T5,SOC Dispatch,JSON forensic report sent to SOC
+4373,T1,Port Isolation,DROP all packets from DEV_005
+4373,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4373,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4373,T4,Forensics Ledger,Signed timestamped tx appended
+4373,T5,SOC Dispatch,JSON forensic report sent to SOC
+4383,T1,Port Isolation,DROP all packets from DEV_001
+4383,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4383,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4383,T4,Forensics Ledger,Signed timestamped tx appended
+4383,T5,SOC Dispatch,JSON forensic report sent to SOC
+4436,T1,Port Isolation,DROP all packets from DEV_005
+4436,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4436,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4436,T4,Forensics Ledger,Signed timestamped tx appended
+4436,T5,SOC Dispatch,JSON forensic report sent to SOC
+4454,T1,Port Isolation,DROP all packets from DEV_002
+4454,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4454,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4454,T4,Forensics Ledger,Signed timestamped tx appended
+4454,T5,SOC Dispatch,JSON forensic report sent to SOC
+4456,T1,Port Isolation,DROP all packets from DEV_004
+4456,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+4456,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+4456,T4,Forensics Ledger,Signed timestamped tx appended
+4456,T5,SOC Dispatch,JSON forensic report sent to SOC
+4466,T1,Port Isolation,DROP all packets from DEV_000
+4466,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+4466,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+4466,T4,Forensics Ledger,Signed timestamped tx appended
+4466,T5,SOC Dispatch,JSON forensic report sent to SOC
+4474,T1,Port Isolation,DROP all packets from DEV_001
+4474,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4474,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4474,T4,Forensics Ledger,Signed timestamped tx appended
+4474,T5,SOC Dispatch,JSON forensic report sent to SOC
+4482,T1,Port Isolation,DROP all packets from DEV_002
+4482,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4482,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4482,T4,Forensics Ledger,Signed timestamped tx appended
+4482,T5,SOC Dispatch,JSON forensic report sent to SOC
+4508,T1,Port Isolation,DROP all packets from DEV_000
+4508,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+4508,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+4508,T4,Forensics Ledger,Signed timestamped tx appended
+4508,T5,SOC Dispatch,JSON forensic report sent to SOC
+4538,T1,Port Isolation,DROP all packets from DEV_002
+4538,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4538,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4538,T4,Forensics Ledger,Signed timestamped tx appended
+4538,T5,SOC Dispatch,JSON forensic report sent to SOC
+4560,T1,Port Isolation,DROP all packets from DEV_003
+4560,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4560,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4560,T4,Forensics Ledger,Signed timestamped tx appended
+4560,T5,SOC Dispatch,JSON forensic report sent to SOC
+4583,T1,Port Isolation,DROP all packets from DEV_005
+4583,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4583,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4583,T4,Forensics Ledger,Signed timestamped tx appended
+4583,T5,SOC Dispatch,JSON forensic report sent to SOC
+4593,T1,Port Isolation,DROP all packets from DEV_001
+4593,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+4593,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+4593,T4,Forensics Ledger,Signed timestamped tx appended
+4593,T5,SOC Dispatch,JSON forensic report sent to SOC
+4637,T1,Port Isolation,DROP all packets from DEV_003
+4637,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4637,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4637,T4,Forensics Ledger,Signed timestamped tx appended
+4637,T5,SOC Dispatch,JSON forensic report sent to SOC
+4689,T1,Port Isolation,DROP all packets from DEV_006
+4689,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+4689,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+4689,T4,Forensics Ledger,Signed timestamped tx appended
+4689,T5,SOC Dispatch,JSON forensic report sent to SOC
+4696,T1,Port Isolation,DROP all packets from DEV_006
+4696,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+4696,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+4696,T4,Forensics Ledger,Signed timestamped tx appended
+4696,T5,SOC Dispatch,JSON forensic report sent to SOC
+4707,T1,Port Isolation,DROP all packets from DEV_003
+4707,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+4707,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+4707,T4,Forensics Ledger,Signed timestamped tx appended
+4707,T5,SOC Dispatch,JSON forensic report sent to SOC
+4734,T1,Port Isolation,DROP all packets from DEV_002
+4734,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4734,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4734,T4,Forensics Ledger,Signed timestamped tx appended
+4734,T5,SOC Dispatch,JSON forensic report sent to SOC
+4736,T1,Port Isolation,DROP all packets from DEV_004
+4736,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+4736,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+4736,T4,Forensics Ledger,Signed timestamped tx appended
+4736,T5,SOC Dispatch,JSON forensic report sent to SOC
+4758,T1,Port Isolation,DROP all packets from DEV_005
+4758,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4758,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4758,T4,Forensics Ledger,Signed timestamped tx appended
+4758,T5,SOC Dispatch,JSON forensic report sent to SOC
+4869,T1,Port Isolation,DROP all packets from DEV_004
+4869,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+4869,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+4869,T4,Forensics Ledger,Signed timestamped tx appended
+4869,T5,SOC Dispatch,JSON forensic report sent to SOC
+4874,T1,Port Isolation,DROP all packets from DEV_002
+4874,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4874,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4874,T4,Forensics Ledger,Signed timestamped tx appended
+4874,T5,SOC Dispatch,JSON forensic report sent to SOC
+4900,T1,Port Isolation,DROP all packets from DEV_000
+4900,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+4900,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+4900,T4,Forensics Ledger,Signed timestamped tx appended
+4900,T5,SOC Dispatch,JSON forensic report sent to SOC
+4944,T1,Port Isolation,DROP all packets from DEV_002
+4944,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+4944,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+4944,T4,Forensics Ledger,Signed timestamped tx appended
+4944,T5,SOC Dispatch,JSON forensic report sent to SOC
+4947,T1,Port Isolation,DROP all packets from DEV_005
+4947,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+4947,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+4947,T4,Forensics Ledger,Signed timestamped tx appended
+4947,T5,SOC Dispatch,JSON forensic report sent to SOC
+5009,T1,Port Isolation,DROP all packets from DEV_004
+5009,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5009,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5009,T4,Forensics Ledger,Signed timestamped tx appended
+5009,T5,SOC Dispatch,JSON forensic report sent to SOC
+5010,T1,Port Isolation,DROP all packets from DEV_005
+5010,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5010,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5010,T4,Forensics Ledger,Signed timestamped tx appended
+5010,T5,SOC Dispatch,JSON forensic report sent to SOC
+5016,T1,Port Isolation,DROP all packets from DEV_004
+5016,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5016,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5016,T4,Forensics Ledger,Signed timestamped tx appended
+5016,T5,SOC Dispatch,JSON forensic report sent to SOC
+5021,T1,Port Isolation,DROP all packets from DEV_002
+5021,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5021,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5021,T4,Forensics Ledger,Signed timestamped tx appended
+5021,T5,SOC Dispatch,JSON forensic report sent to SOC
+5045,T1,Port Isolation,DROP all packets from DEV_005
+5045,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5045,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5045,T4,Forensics Ledger,Signed timestamped tx appended
+5045,T5,SOC Dispatch,JSON forensic report sent to SOC
+5052,T1,Port Isolation,DROP all packets from DEV_005
+5052,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5052,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5052,T4,Forensics Ledger,Signed timestamped tx appended
+5052,T5,SOC Dispatch,JSON forensic report sent to SOC
+5055,T1,Port Isolation,DROP all packets from DEV_001
+5055,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5055,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5055,T4,Forensics Ledger,Signed timestamped tx appended
+5055,T5,SOC Dispatch,JSON forensic report sent to SOC
+5107,T1,Port Isolation,DROP all packets from DEV_004
+5107,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5107,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5107,T4,Forensics Ledger,Signed timestamped tx appended
+5107,T5,SOC Dispatch,JSON forensic report sent to SOC
+5150,T1,Port Isolation,DROP all packets from DEV_005
+5150,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5150,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5150,T4,Forensics Ledger,Signed timestamped tx appended
+5150,T5,SOC Dispatch,JSON forensic report sent to SOC
+5171,T1,Port Isolation,DROP all packets from DEV_005
+5171,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5171,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5171,T4,Forensics Ledger,Signed timestamped tx appended
+5171,T5,SOC Dispatch,JSON forensic report sent to SOC
+5174,T1,Port Isolation,DROP all packets from DEV_001
+5174,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5174,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5174,T4,Forensics Ledger,Signed timestamped tx appended
+5174,T5,SOC Dispatch,JSON forensic report sent to SOC
+5202,T1,Port Isolation,DROP all packets from DEV_001
+5202,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5202,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5202,T4,Forensics Ledger,Signed timestamped tx appended
+5202,T5,SOC Dispatch,JSON forensic report sent to SOC
+5210,T1,Port Isolation,DROP all packets from DEV_002
+5210,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5210,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5210,T4,Forensics Ledger,Signed timestamped tx appended
+5210,T5,SOC Dispatch,JSON forensic report sent to SOC
+5232,T1,Port Isolation,DROP all packets from DEV_003
+5232,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5232,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5232,T4,Forensics Ledger,Signed timestamped tx appended
+5232,T5,SOC Dispatch,JSON forensic report sent to SOC
+5238,T1,Port Isolation,DROP all packets from DEV_002
+5238,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5238,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5238,T4,Forensics Ledger,Signed timestamped tx appended
+5238,T5,SOC Dispatch,JSON forensic report sent to SOC
+5262,T1,Port Isolation,DROP all packets from DEV_005
+5262,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5262,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5262,T4,Forensics Ledger,Signed timestamped tx appended
+5262,T5,SOC Dispatch,JSON forensic report sent to SOC
+5293,T1,Port Isolation,DROP all packets from DEV_001
+5293,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5293,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5293,T4,Forensics Ledger,Signed timestamped tx appended
+5293,T5,SOC Dispatch,JSON forensic report sent to SOC
+5335,T1,Port Isolation,DROP all packets from DEV_001
+5335,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5335,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5335,T4,Forensics Ledger,Signed timestamped tx appended
+5335,T5,SOC Dispatch,JSON forensic report sent to SOC
+5345,T1,Port Isolation,DROP all packets from DEV_004
+5345,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5345,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5345,T4,Forensics Ledger,Signed timestamped tx appended
+5345,T5,SOC Dispatch,JSON forensic report sent to SOC
+5354,T1,Port Isolation,DROP all packets from DEV_006
+5354,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+5354,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+5354,T4,Forensics Ledger,Signed timestamped tx appended
+5354,T5,SOC Dispatch,JSON forensic report sent to SOC
+5364,T1,Port Isolation,DROP all packets from DEV_002
+5364,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5364,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5364,T4,Forensics Ledger,Signed timestamped tx appended
+5364,T5,SOC Dispatch,JSON forensic report sent to SOC
+5374,T1,Port Isolation,DROP all packets from DEV_005
+5374,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5374,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5374,T4,Forensics Ledger,Signed timestamped tx appended
+5374,T5,SOC Dispatch,JSON forensic report sent to SOC
+5432,T1,Port Isolation,DROP all packets from DEV_000
+5432,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+5432,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+5432,T4,Forensics Ledger,Signed timestamped tx appended
+5432,T5,SOC Dispatch,JSON forensic report sent to SOC
+5449,T1,Port Isolation,DROP all packets from DEV_003
+5449,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5449,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5449,T4,Forensics Ledger,Signed timestamped tx appended
+5449,T5,SOC Dispatch,JSON forensic report sent to SOC
+5462,T1,Port Isolation,DROP all packets from DEV_002
+5462,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5462,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5462,T4,Forensics Ledger,Signed timestamped tx appended
+5462,T5,SOC Dispatch,JSON forensic report sent to SOC
+5477,T1,Port Isolation,DROP all packets from DEV_003
+5477,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5477,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5477,T4,Forensics Ledger,Signed timestamped tx appended
+5477,T5,SOC Dispatch,JSON forensic report sent to SOC
+5478,T1,Port Isolation,DROP all packets from DEV_004
+5478,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5478,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5478,T4,Forensics Ledger,Signed timestamped tx appended
+5478,T5,SOC Dispatch,JSON forensic report sent to SOC
+5490,T1,Port Isolation,DROP all packets from DEV_002
+5490,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5490,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5490,T4,Forensics Ledger,Signed timestamped tx appended
+5490,T5,SOC Dispatch,JSON forensic report sent to SOC
+5512,T1,Port Isolation,DROP all packets from DEV_003
+5512,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5512,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5512,T4,Forensics Ledger,Signed timestamped tx appended
+5512,T5,SOC Dispatch,JSON forensic report sent to SOC
+5538,T1,Port Isolation,DROP all packets from DEV_001
+5538,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5538,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5538,T4,Forensics Ledger,Signed timestamped tx appended
+5538,T5,SOC Dispatch,JSON forensic report sent to SOC
+5562,T1,Port Isolation,DROP all packets from DEV_004
+5562,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5562,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5562,T4,Forensics Ledger,Signed timestamped tx appended
+5562,T5,SOC Dispatch,JSON forensic report sent to SOC
+5564,T1,Port Isolation,DROP all packets from DEV_006
+5564,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+5564,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+5564,T4,Forensics Ledger,Signed timestamped tx appended
+5564,T5,SOC Dispatch,JSON forensic report sent to SOC
+5595,T1,Port Isolation,DROP all packets from DEV_002
+5595,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5595,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5595,T4,Forensics Ledger,Signed timestamped tx appended
+5595,T5,SOC Dispatch,JSON forensic report sent to SOC
+5597,T1,Port Isolation,DROP all packets from DEV_004
+5597,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5597,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5597,T4,Forensics Ledger,Signed timestamped tx appended
+5597,T5,SOC Dispatch,JSON forensic report sent to SOC
+5604,T1,Port Isolation,DROP all packets from DEV_004
+5604,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5604,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5604,T4,Forensics Ledger,Signed timestamped tx appended
+5604,T5,SOC Dispatch,JSON forensic report sent to SOC
+5620,T1,Port Isolation,DROP all packets from DEV_006
+5620,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+5620,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+5620,T4,Forensics Ledger,Signed timestamped tx appended
+5620,T5,SOC Dispatch,JSON forensic report sent to SOC
+5623,T1,Port Isolation,DROP all packets from DEV_002
+5623,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5623,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5623,T4,Forensics Ledger,Signed timestamped tx appended
+5623,T5,SOC Dispatch,JSON forensic report sent to SOC
+5648,T1,Port Isolation,DROP all packets from DEV_006
+5648,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+5648,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+5648,T4,Forensics Ledger,Signed timestamped tx appended
+5648,T5,SOC Dispatch,JSON forensic report sent to SOC
+5651,T1,Port Isolation,DROP all packets from DEV_002
+5651,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5651,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5651,T4,Forensics Ledger,Signed timestamped tx appended
+5651,T5,SOC Dispatch,JSON forensic report sent to SOC
+5722,T1,Port Isolation,DROP all packets from DEV_003
+5722,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5722,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5722,T4,Forensics Ledger,Signed timestamped tx appended
+5722,T5,SOC Dispatch,JSON forensic report sent to SOC
+5742,T1,Port Isolation,DROP all packets from DEV_002
+5742,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5742,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5742,T4,Forensics Ledger,Signed timestamped tx appended
+5742,T5,SOC Dispatch,JSON forensic report sent to SOC
+5743,T1,Port Isolation,DROP all packets from DEV_003
+5743,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5743,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5743,T4,Forensics Ledger,Signed timestamped tx appended
+5743,T5,SOC Dispatch,JSON forensic report sent to SOC
+5756,T1,Port Isolation,DROP all packets from DEV_002
+5756,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5756,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5756,T4,Forensics Ledger,Signed timestamped tx appended
+5756,T5,SOC Dispatch,JSON forensic report sent to SOC
+5778,T1,Port Isolation,DROP all packets from DEV_003
+5778,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5778,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5778,T4,Forensics Ledger,Signed timestamped tx appended
+5778,T5,SOC Dispatch,JSON forensic report sent to SOC
+5843,T1,Port Isolation,DROP all packets from DEV_005
+5843,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+5843,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+5843,T4,Forensics Ledger,Signed timestamped tx appended
+5843,T5,SOC Dispatch,JSON forensic report sent to SOC
+5846,T1,Port Isolation,DROP all packets from DEV_001
+5846,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5846,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5846,T4,Forensics Ledger,Signed timestamped tx appended
+5846,T5,SOC Dispatch,JSON forensic report sent to SOC
+5855,T1,Port Isolation,DROP all packets from DEV_003
+5855,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5855,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5855,T4,Forensics Ledger,Signed timestamped tx appended
+5855,T5,SOC Dispatch,JSON forensic report sent to SOC
+5904,T1,Port Isolation,DROP all packets from DEV_003
+5904,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+5904,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+5904,T4,Forensics Ledger,Signed timestamped tx appended
+5904,T5,SOC Dispatch,JSON forensic report sent to SOC
+5905,T1,Port Isolation,DROP all packets from DEV_004
+5905,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5905,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5905,T4,Forensics Ledger,Signed timestamped tx appended
+5905,T5,SOC Dispatch,JSON forensic report sent to SOC
+5916,T1,Port Isolation,DROP all packets from DEV_001
+5916,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+5916,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+5916,T4,Forensics Ledger,Signed timestamped tx appended
+5916,T5,SOC Dispatch,JSON forensic report sent to SOC
+5921,T1,Port Isolation,DROP all packets from DEV_006
+5921,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+5921,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+5921,T4,Forensics Ledger,Signed timestamped tx appended
+5921,T5,SOC Dispatch,JSON forensic report sent to SOC
+5975,T1,Port Isolation,DROP all packets from DEV_004
+5975,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+5975,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+5975,T4,Forensics Ledger,Signed timestamped tx appended
+5975,T5,SOC Dispatch,JSON forensic report sent to SOC
+5994,T1,Port Isolation,DROP all packets from DEV_002
+5994,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+5994,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+5994,T4,Forensics Ledger,Signed timestamped tx appended
+5994,T5,SOC Dispatch,JSON forensic report sent to SOC
+6035,T1,Port Isolation,DROP all packets from DEV_001
+6035,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+6035,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+6035,T4,Forensics Ledger,Signed timestamped tx appended
+6035,T5,SOC Dispatch,JSON forensic report sent to SOC
+6036,T1,Port Isolation,DROP all packets from DEV_002
+6036,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+6036,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+6036,T4,Forensics Ledger,Signed timestamped tx appended
+6036,T5,SOC Dispatch,JSON forensic report sent to SOC
+6048,T1,Port Isolation,DROP all packets from DEV_000
+6048,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+6048,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+6048,T4,Forensics Ledger,Signed timestamped tx appended
+6048,T5,SOC Dispatch,JSON forensic report sent to SOC
+6101,T1,Port Isolation,DROP all packets from DEV_004
+6101,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6101,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6101,T4,Forensics Ledger,Signed timestamped tx appended
+6101,T5,SOC Dispatch,JSON forensic report sent to SOC
+6102,T1,Port Isolation,DROP all packets from DEV_005
+6102,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+6102,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+6102,T4,Forensics Ledger,Signed timestamped tx appended
+6102,T5,SOC Dispatch,JSON forensic report sent to SOC
+6105,T1,Port Isolation,DROP all packets from DEV_001
+6105,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+6105,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+6105,T4,Forensics Ledger,Signed timestamped tx appended
+6105,T5,SOC Dispatch,JSON forensic report sent to SOC
+6108,T1,Port Isolation,DROP all packets from DEV_004
+6108,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6108,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6108,T4,Forensics Ledger,Signed timestamped tx appended
+6108,T5,SOC Dispatch,JSON forensic report sent to SOC
+6140,T1,Port Isolation,DROP all packets from DEV_001
+6140,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+6140,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+6140,T4,Forensics Ledger,Signed timestamped tx appended
+6140,T5,SOC Dispatch,JSON forensic report sent to SOC
+6145,T1,Port Isolation,DROP all packets from DEV_006
+6145,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+6145,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+6145,T4,Forensics Ledger,Signed timestamped tx appended
+6145,T5,SOC Dispatch,JSON forensic report sent to SOC
+6167,T1,Port Isolation,DROP all packets from DEV_000
+6167,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+6167,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+6167,T4,Forensics Ledger,Signed timestamped tx appended
+6167,T5,SOC Dispatch,JSON forensic report sent to SOC
+6183,T1,Port Isolation,DROP all packets from DEV_002
+6183,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+6183,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+6183,T4,Forensics Ledger,Signed timestamped tx appended
+6183,T5,SOC Dispatch,JSON forensic report sent to SOC
+6194,T1,Port Isolation,DROP all packets from DEV_006
+6194,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+6194,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+6194,T4,Forensics Ledger,Signed timestamped tx appended
+6194,T5,SOC Dispatch,JSON forensic report sent to SOC
+6239,T1,Port Isolation,DROP all packets from DEV_002
+6239,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+6239,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+6239,T4,Forensics Ledger,Signed timestamped tx appended
+6239,T5,SOC Dispatch,JSON forensic report sent to SOC
+6240,T1,Port Isolation,DROP all packets from DEV_003
+6240,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+6240,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+6240,T4,Forensics Ledger,Signed timestamped tx appended
+6240,T5,SOC Dispatch,JSON forensic report sent to SOC
+6272,T1,Port Isolation,DROP all packets from DEV_000
+6272,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+6272,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+6272,T4,Forensics Ledger,Signed timestamped tx appended
+6272,T5,SOC Dispatch,JSON forensic report sent to SOC
+6329,T1,Port Isolation,DROP all packets from DEV_001
+6329,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+6329,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+6329,T4,Forensics Ledger,Signed timestamped tx appended
+6329,T5,SOC Dispatch,JSON forensic report sent to SOC
+6339,T1,Port Isolation,DROP all packets from DEV_004
+6339,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6339,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6339,T4,Forensics Ledger,Signed timestamped tx appended
+6339,T5,SOC Dispatch,JSON forensic report sent to SOC
+6346,T1,Port Isolation,DROP all packets from DEV_004
+6346,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6346,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6346,T4,Forensics Ledger,Signed timestamped tx appended
+6346,T5,SOC Dispatch,JSON forensic report sent to SOC
+6351,T1,Port Isolation,DROP all packets from DEV_002
+6351,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+6351,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+6351,T4,Forensics Ledger,Signed timestamped tx appended
+6351,T5,SOC Dispatch,JSON forensic report sent to SOC
+6354,T1,Port Isolation,DROP all packets from DEV_005
+6354,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+6354,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+6354,T4,Forensics Ledger,Signed timestamped tx appended
+6354,T5,SOC Dispatch,JSON forensic report sent to SOC
+6385,T1,Port Isolation,DROP all packets from DEV_001
+6385,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+6385,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+6385,T4,Forensics Ledger,Signed timestamped tx appended
+6385,T5,SOC Dispatch,JSON forensic report sent to SOC
+6483,T1,Port Isolation,DROP all packets from DEV_001
+6483,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+6483,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+6483,T4,Forensics Ledger,Signed timestamped tx appended
+6483,T5,SOC Dispatch,JSON forensic report sent to SOC
+6487,T1,Port Isolation,DROP all packets from DEV_005
+6487,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+6487,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+6487,T4,Forensics Ledger,Signed timestamped tx appended
+6487,T5,SOC Dispatch,JSON forensic report sent to SOC
+6507,T1,Port Isolation,DROP all packets from DEV_004
+6507,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6507,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6507,T4,Forensics Ledger,Signed timestamped tx appended
+6507,T5,SOC Dispatch,JSON forensic report sent to SOC
+6542,T1,Port Isolation,DROP all packets from DEV_004
+6542,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6542,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6542,T4,Forensics Ledger,Signed timestamped tx appended
+6542,T5,SOC Dispatch,JSON forensic report sent to SOC
+6555,T1,Port Isolation,DROP all packets from DEV_003
+6555,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+6555,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+6555,T4,Forensics Ledger,Signed timestamped tx appended
+6555,T5,SOC Dispatch,JSON forensic report sent to SOC
+6570,T1,Port Isolation,DROP all packets from DEV_004
+6570,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6570,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6570,T4,Forensics Ledger,Signed timestamped tx appended
+6570,T5,SOC Dispatch,JSON forensic report sent to SOC
+6594,T1,Port Isolation,DROP all packets from DEV_000
+6594,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+6594,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+6594,T4,Forensics Ledger,Signed timestamped tx appended
+6594,T5,SOC Dispatch,JSON forensic report sent to SOC
+6626,T1,Port Isolation,DROP all packets from DEV_004
+6626,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6626,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6626,T4,Forensics Ledger,Signed timestamped tx appended
+6626,T5,SOC Dispatch,JSON forensic report sent to SOC
+6656,T1,Port Isolation,DROP all packets from DEV_006
+6656,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+6656,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+6656,T4,Forensics Ledger,Signed timestamped tx appended
+6656,T5,SOC Dispatch,JSON forensic report sent to SOC
+6684,T1,Port Isolation,DROP all packets from DEV_006
+6684,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+6684,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+6684,T4,Forensics Ledger,Signed timestamped tx appended
+6684,T5,SOC Dispatch,JSON forensic report sent to SOC
+6690,T1,Port Isolation,DROP all packets from DEV_005
+6690,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+6690,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+6690,T4,Forensics Ledger,Signed timestamped tx appended
+6690,T5,SOC Dispatch,JSON forensic report sent to SOC
+6723,T1,Port Isolation,DROP all packets from DEV_003
+6723,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+6723,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+6723,T4,Forensics Ledger,Signed timestamped tx appended
+6723,T5,SOC Dispatch,JSON forensic report sent to SOC
+6773,T1,Port Isolation,DROP all packets from DEV_004
+6773,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+6773,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+6773,T4,Forensics Ledger,Signed timestamped tx appended
+6773,T5,SOC Dispatch,JSON forensic report sent to SOC
+6778,T1,Port Isolation,DROP all packets from DEV_002
+6778,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+6778,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+6778,T4,Forensics Ledger,Signed timestamped tx appended
+6778,T5,SOC Dispatch,JSON forensic report sent to SOC
+6785,T1,Port Isolation,DROP all packets from DEV_002
+6785,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+6785,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+6785,T4,Forensics Ledger,Signed timestamped tx appended
+6785,T5,SOC Dispatch,JSON forensic report sent to SOC
+6786,T1,Port Isolation,DROP all packets from DEV_003
+6786,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+6786,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+6786,T4,Forensics Ledger,Signed timestamped tx appended
+6786,T5,SOC Dispatch,JSON forensic report sent to SOC
+6844,T1,Port Isolation,DROP all packets from DEV_005
+6844,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+6844,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+6844,T4,Forensics Ledger,Signed timestamped tx appended
+6844,T5,SOC Dispatch,JSON forensic report sent to SOC
+6867,T1,Port Isolation,DROP all packets from DEV_000
+6867,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+6867,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+6867,T4,Forensics Ledger,Signed timestamped tx appended
+6867,T5,SOC Dispatch,JSON forensic report sent to SOC
+6880,T1,Port Isolation,DROP all packets from DEV_006
+6880,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+6880,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+6880,T4,Forensics Ledger,Signed timestamped tx appended
+6880,T5,SOC Dispatch,JSON forensic report sent to SOC
+6887,T1,Port Isolation,DROP all packets from DEV_006
+6887,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+6887,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+6887,T4,Forensics Ledger,Signed timestamped tx appended
+6887,T5,SOC Dispatch,JSON forensic report sent to SOC
+7011,T1,Port Isolation,DROP all packets from DEV_004
+7011,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+7011,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+7011,T4,Forensics Ledger,Signed timestamped tx appended
+7011,T5,SOC Dispatch,JSON forensic report sent to SOC
+7013,T1,Port Isolation,DROP all packets from DEV_006
+7013,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+7013,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+7013,T4,Forensics Ledger,Signed timestamped tx appended
+7013,T5,SOC Dispatch,JSON forensic report sent to SOC
+7033,T1,Port Isolation,DROP all packets from DEV_005
+7033,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7033,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7033,T4,Forensics Ledger,Signed timestamped tx appended
+7033,T5,SOC Dispatch,JSON forensic report sent to SOC
+7060,T1,Port Isolation,DROP all packets from DEV_004
+7060,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+7060,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+7060,T4,Forensics Ledger,Signed timestamped tx appended
+7060,T5,SOC Dispatch,JSON forensic report sent to SOC
+7126,T1,Port Isolation,DROP all packets from DEV_000
+7126,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+7126,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+7126,T4,Forensics Ledger,Signed timestamped tx appended
+7126,T5,SOC Dispatch,JSON forensic report sent to SOC
+7138,T1,Port Isolation,DROP all packets from DEV_005
+7138,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7138,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7138,T4,Forensics Ledger,Signed timestamped tx appended
+7138,T5,SOC Dispatch,JSON forensic report sent to SOC
+7139,T1,Port Isolation,DROP all packets from DEV_006
+7139,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+7139,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+7139,T4,Forensics Ledger,Signed timestamped tx appended
+7139,T5,SOC Dispatch,JSON forensic report sent to SOC
+7203,T1,Port Isolation,DROP all packets from DEV_000
+7203,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+7203,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+7203,T4,Forensics Ledger,Signed timestamped tx appended
+7203,T5,SOC Dispatch,JSON forensic report sent to SOC
+7239,T1,Port Isolation,DROP all packets from DEV_001
+7239,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7239,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7239,T4,Forensics Ledger,Signed timestamped tx appended
+7239,T5,SOC Dispatch,JSON forensic report sent to SOC
+7263,T1,Port Isolation,DROP all packets from DEV_004
+7263,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+7263,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+7263,T4,Forensics Ledger,Signed timestamped tx appended
+7263,T5,SOC Dispatch,JSON forensic report sent to SOC
+7270,T1,Port Isolation,DROP all packets from DEV_004
+7270,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+7270,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+7270,T4,Forensics Ledger,Signed timestamped tx appended
+7270,T5,SOC Dispatch,JSON forensic report sent to SOC
+7276,T1,Port Isolation,DROP all packets from DEV_003
+7276,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+7276,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+7276,T4,Forensics Ledger,Signed timestamped tx appended
+7276,T5,SOC Dispatch,JSON forensic report sent to SOC
+7306,T1,Port Isolation,DROP all packets from DEV_005
+7306,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7306,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7306,T4,Forensics Ledger,Signed timestamped tx appended
+7306,T5,SOC Dispatch,JSON forensic report sent to SOC
+7363,T1,Port Isolation,DROP all packets from DEV_006
+7363,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+7363,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+7363,T4,Forensics Ledger,Signed timestamped tx appended
+7363,T5,SOC Dispatch,JSON forensic report sent to SOC
+7371,T1,Port Isolation,DROP all packets from DEV_000
+7371,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+7371,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+7371,T4,Forensics Ledger,Signed timestamped tx appended
+7371,T5,SOC Dispatch,JSON forensic report sent to SOC
+7390,T1,Port Isolation,DROP all packets from DEV_005
+7390,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7390,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7390,T4,Forensics Ledger,Signed timestamped tx appended
+7390,T5,SOC Dispatch,JSON forensic report sent to SOC
+7421,T1,Port Isolation,DROP all packets from DEV_001
+7421,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7421,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7421,T4,Forensics Ledger,Signed timestamped tx appended
+7421,T5,SOC Dispatch,JSON forensic report sent to SOC
+7439,T1,Port Isolation,DROP all packets from DEV_005
+7439,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7439,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7439,T4,Forensics Ledger,Signed timestamped tx appended
+7439,T5,SOC Dispatch,JSON forensic report sent to SOC
+7470,T1,Port Isolation,DROP all packets from DEV_001
+7470,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7470,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7470,T4,Forensics Ledger,Signed timestamped tx appended
+7470,T5,SOC Dispatch,JSON forensic report sent to SOC
+7507,T1,Port Isolation,DROP all packets from DEV_003
+7507,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+7507,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+7507,T4,Forensics Ledger,Signed timestamped tx appended
+7507,T5,SOC Dispatch,JSON forensic report sent to SOC
+7511,T1,Port Isolation,DROP all packets from DEV_000
+7511,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+7511,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+7511,T4,Forensics Ledger,Signed timestamped tx appended
+7511,T5,SOC Dispatch,JSON forensic report sent to SOC
+7550,T1,Port Isolation,DROP all packets from DEV_004
+7550,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+7550,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+7550,T4,Forensics Ledger,Signed timestamped tx appended
+7550,T5,SOC Dispatch,JSON forensic report sent to SOC
+7589,T1,Port Isolation,DROP all packets from DEV_001
+7589,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7589,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7589,T4,Forensics Ledger,Signed timestamped tx appended
+7589,T5,SOC Dispatch,JSON forensic report sent to SOC
+7591,T1,Port Isolation,DROP all packets from DEV_003
+7591,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+7591,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+7591,T4,Forensics Ledger,Signed timestamped tx appended
+7591,T5,SOC Dispatch,JSON forensic report sent to SOC
+7606,T1,Port Isolation,DROP all packets from DEV_004
+7606,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+7606,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+7606,T4,Forensics Ledger,Signed timestamped tx appended
+7606,T5,SOC Dispatch,JSON forensic report sent to SOC
+7636,T1,Port Isolation,DROP all packets from DEV_006
+7636,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+7636,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+7636,T4,Forensics Ledger,Signed timestamped tx appended
+7636,T5,SOC Dispatch,JSON forensic report sent to SOC
+7638,T1,Port Isolation,DROP all packets from DEV_001
+7638,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7638,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7638,T4,Forensics Ledger,Signed timestamped tx appended
+7638,T5,SOC Dispatch,JSON forensic report sent to SOC
+7670,T1,Port Isolation,DROP all packets from DEV_005
+7670,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7670,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7670,T4,Forensics Ledger,Signed timestamped tx appended
+7670,T5,SOC Dispatch,JSON forensic report sent to SOC
+7684,T1,Port Isolation,DROP all packets from DEV_005
+7684,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7684,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7684,T4,Forensics Ledger,Signed timestamped tx appended
+7684,T5,SOC Dispatch,JSON forensic report sent to SOC
+7715,T1,Port Isolation,DROP all packets from DEV_001
+7715,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7715,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7715,T4,Forensics Ledger,Signed timestamped tx appended
+7715,T5,SOC Dispatch,JSON forensic report sent to SOC
+7733,T1,Port Isolation,DROP all packets from DEV_005
+7733,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7733,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7733,T4,Forensics Ledger,Signed timestamped tx appended
+7733,T5,SOC Dispatch,JSON forensic report sent to SOC
+7743,T1,Port Isolation,DROP all packets from DEV_001
+7743,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7743,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7743,T4,Forensics Ledger,Signed timestamped tx appended
+7743,T5,SOC Dispatch,JSON forensic report sent to SOC
+7789,T1,Port Isolation,DROP all packets from DEV_005
+7789,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7789,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7789,T4,Forensics Ledger,Signed timestamped tx appended
+7789,T5,SOC Dispatch,JSON forensic report sent to SOC
+7796,T1,Port Isolation,DROP all packets from DEV_005
+7796,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7796,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7796,T4,Forensics Ledger,Signed timestamped tx appended
+7796,T5,SOC Dispatch,JSON forensic report sent to SOC
+7806,T1,Port Isolation,DROP all packets from DEV_001
+7806,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+7806,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+7806,T4,Forensics Ledger,Signed timestamped tx appended
+7806,T5,SOC Dispatch,JSON forensic report sent to SOC
+7814,T1,Port Isolation,DROP all packets from DEV_002
+7814,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+7814,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+7814,T4,Forensics Ledger,Signed timestamped tx appended
+7814,T5,SOC Dispatch,JSON forensic report sent to SOC
+7819,T1,Port Isolation,DROP all packets from DEV_000
+7819,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+7819,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+7819,T4,Forensics Ledger,Signed timestamped tx appended
+7819,T5,SOC Dispatch,JSON forensic report sent to SOC
+7898,T1,Port Isolation,DROP all packets from DEV_002
+7898,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+7898,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+7898,T4,Forensics Ledger,Signed timestamped tx appended
+7898,T5,SOC Dispatch,JSON forensic report sent to SOC
+7910,T1,Port Isolation,DROP all packets from DEV_000
+7910,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+7910,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+7910,T4,Forensics Ledger,Signed timestamped tx appended
+7910,T5,SOC Dispatch,JSON forensic report sent to SOC
+7922,T1,Port Isolation,DROP all packets from DEV_005
+7922,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+7922,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+7922,T4,Forensics Ledger,Signed timestamped tx appended
+7922,T5,SOC Dispatch,JSON forensic report sent to SOC
+7934,T1,Port Isolation,DROP all packets from DEV_003
+7934,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+7934,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+7934,T4,Forensics Ledger,Signed timestamped tx appended
+7934,T5,SOC Dispatch,JSON forensic report sent to SOC
+8024,T1,Port Isolation,DROP all packets from DEV_002
+8024,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+8024,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+8024,T4,Forensics Ledger,Signed timestamped tx appended
+8024,T5,SOC Dispatch,JSON forensic report sent to SOC
+8055,T1,Port Isolation,DROP all packets from DEV_005
+8055,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8055,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8055,T4,Forensics Ledger,Signed timestamped tx appended
+8055,T5,SOC Dispatch,JSON forensic report sent to SOC
+8086,T1,Port Isolation,DROP all packets from DEV_001
+8086,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+8086,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+8086,T4,Forensics Ledger,Signed timestamped tx appended
+8086,T5,SOC Dispatch,JSON forensic report sent to SOC
+8096,T1,Port Isolation,DROP all packets from DEV_004
+8096,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8096,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8096,T4,Forensics Ledger,Signed timestamped tx appended
+8096,T5,SOC Dispatch,JSON forensic report sent to SOC
+8110,T1,Port Isolation,DROP all packets from DEV_004
+8110,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8110,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8110,T4,Forensics Ledger,Signed timestamped tx appended
+8110,T5,SOC Dispatch,JSON forensic report sent to SOC
+8111,T1,Port Isolation,DROP all packets from DEV_005
+8111,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8111,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8111,T4,Forensics Ledger,Signed timestamped tx appended
+8111,T5,SOC Dispatch,JSON forensic report sent to SOC
+8131,T1,Port Isolation,DROP all packets from DEV_004
+8131,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8131,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8131,T4,Forensics Ledger,Signed timestamped tx appended
+8131,T5,SOC Dispatch,JSON forensic report sent to SOC
+8148,T1,Port Isolation,DROP all packets from DEV_000
+8148,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+8148,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+8148,T4,Forensics Ledger,Signed timestamped tx appended
+8148,T5,SOC Dispatch,JSON forensic report sent to SOC
+8171,T1,Port Isolation,DROP all packets from DEV_002
+8171,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+8171,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+8171,T4,Forensics Ledger,Signed timestamped tx appended
+8171,T5,SOC Dispatch,JSON forensic report sent to SOC
+8177,T1,Port Isolation,DROP all packets from DEV_001
+8177,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+8177,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+8177,T4,Forensics Ledger,Signed timestamped tx appended
+8177,T5,SOC Dispatch,JSON forensic report sent to SOC
+8242,T1,Port Isolation,DROP all packets from DEV_003
+8242,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8242,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8242,T4,Forensics Ledger,Signed timestamped tx appended
+8242,T5,SOC Dispatch,JSON forensic report sent to SOC
+8244,T1,Port Isolation,DROP all packets from DEV_005
+8244,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8244,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8244,T4,Forensics Ledger,Signed timestamped tx appended
+8244,T5,SOC Dispatch,JSON forensic report sent to SOC
+8295,T1,Port Isolation,DROP all packets from DEV_000
+8295,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+8295,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+8295,T4,Forensics Ledger,Signed timestamped tx appended
+8295,T5,SOC Dispatch,JSON forensic report sent to SOC
+8302,T1,Port Isolation,DROP all packets from DEV_000
+8302,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+8302,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+8302,T4,Forensics Ledger,Signed timestamped tx appended
+8302,T5,SOC Dispatch,JSON forensic report sent to SOC
+8338,T1,Port Isolation,DROP all packets from DEV_001
+8338,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+8338,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+8338,T4,Forensics Ledger,Signed timestamped tx appended
+8338,T5,SOC Dispatch,JSON forensic report sent to SOC
+8355,T1,Port Isolation,DROP all packets from DEV_004
+8355,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8355,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8355,T4,Forensics Ledger,Signed timestamped tx appended
+8355,T5,SOC Dispatch,JSON forensic report sent to SOC
+8370,T1,Port Isolation,DROP all packets from DEV_005
+8370,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8370,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8370,T4,Forensics Ledger,Signed timestamped tx appended
+8370,T5,SOC Dispatch,JSON forensic report sent to SOC
+8382,T1,Port Isolation,DROP all packets from DEV_003
+8382,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8382,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8382,T4,Forensics Ledger,Signed timestamped tx appended
+8382,T5,SOC Dispatch,JSON forensic report sent to SOC
+8389,T1,Port Isolation,DROP all packets from DEV_003
+8389,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8389,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8389,T4,Forensics Ledger,Signed timestamped tx appended
+8389,T5,SOC Dispatch,JSON forensic report sent to SOC
+8396,T1,Port Isolation,DROP all packets from DEV_003
+8396,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8396,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8396,T4,Forensics Ledger,Signed timestamped tx appended
+8396,T5,SOC Dispatch,JSON forensic report sent to SOC
+8411,T1,Port Isolation,DROP all packets from DEV_004
+8411,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8411,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8411,T4,Forensics Ledger,Signed timestamped tx appended
+8411,T5,SOC Dispatch,JSON forensic report sent to SOC
+8417,T1,Port Isolation,DROP all packets from DEV_003
+8417,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8417,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8417,T4,Forensics Ledger,Signed timestamped tx appended
+8417,T5,SOC Dispatch,JSON forensic report sent to SOC
+8427,T1,Port Isolation,DROP all packets from DEV_006
+8427,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+8427,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+8427,T4,Forensics Ledger,Signed timestamped tx appended
+8427,T5,SOC Dispatch,JSON forensic report sent to SOC
+8444,T1,Port Isolation,DROP all packets from DEV_002
+8444,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+8444,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+8444,T4,Forensics Ledger,Signed timestamped tx appended
+8444,T5,SOC Dispatch,JSON forensic report sent to SOC
+8452,T1,Port Isolation,DROP all packets from DEV_003
+8452,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8452,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8452,T4,Forensics Ledger,Signed timestamped tx appended
+8452,T5,SOC Dispatch,JSON forensic report sent to SOC
+8486,T1,Port Isolation,DROP all packets from DEV_002
+8486,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+8486,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+8486,T4,Forensics Ledger,Signed timestamped tx appended
+8486,T5,SOC Dispatch,JSON forensic report sent to SOC
+8508,T1,Port Isolation,DROP all packets from DEV_003
+8508,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8508,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8508,T4,Forensics Ledger,Signed timestamped tx appended
+8508,T5,SOC Dispatch,JSON forensic report sent to SOC
+8517,T1,Port Isolation,DROP all packets from DEV_005
+8517,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8517,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8517,T4,Forensics Ledger,Signed timestamped tx appended
+8517,T5,SOC Dispatch,JSON forensic report sent to SOC
+8532,T1,Port Isolation,DROP all packets from DEV_006
+8532,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+8532,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+8532,T4,Forensics Ledger,Signed timestamped tx appended
+8532,T5,SOC Dispatch,JSON forensic report sent to SOC
+8572,T1,Port Isolation,DROP all packets from DEV_004
+8572,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8572,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8572,T4,Forensics Ledger,Signed timestamped tx appended
+8572,T5,SOC Dispatch,JSON forensic report sent to SOC
+8587,T1,Port Isolation,DROP all packets from DEV_005
+8587,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8587,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8587,T4,Forensics Ledger,Signed timestamped tx appended
+8587,T5,SOC Dispatch,JSON forensic report sent to SOC
+8646,T1,Port Isolation,DROP all packets from DEV_001
+8646,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+8646,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+8646,T4,Forensics Ledger,Signed timestamped tx appended
+8646,T5,SOC Dispatch,JSON forensic report sent to SOC
+8655,T1,Port Isolation,DROP all packets from DEV_003
+8655,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8655,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8655,T4,Forensics Ledger,Signed timestamped tx appended
+8655,T5,SOC Dispatch,JSON forensic report sent to SOC
+8657,T1,Port Isolation,DROP all packets from DEV_005
+8657,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8657,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8657,T4,Forensics Ledger,Signed timestamped tx appended
+8657,T5,SOC Dispatch,JSON forensic report sent to SOC
+8670,T1,Port Isolation,DROP all packets from DEV_004
+8670,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8670,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8670,T4,Forensics Ledger,Signed timestamped tx appended
+8670,T5,SOC Dispatch,JSON forensic report sent to SOC
+8673,T1,Port Isolation,DROP all packets from DEV_000
+8673,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+8673,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+8673,T4,Forensics Ledger,Signed timestamped tx appended
+8673,T5,SOC Dispatch,JSON forensic report sent to SOC
+8678,T1,Port Isolation,DROP all packets from DEV_005
+8678,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8678,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8678,T4,Forensics Ledger,Signed timestamped tx appended
+8678,T5,SOC Dispatch,JSON forensic report sent to SOC
+8691,T1,Port Isolation,DROP all packets from DEV_004
+8691,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+8691,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+8691,T4,Forensics Ledger,Signed timestamped tx appended
+8691,T5,SOC Dispatch,JSON forensic report sent to SOC
+8704,T1,Port Isolation,DROP all packets from DEV_003
+8704,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8704,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8704,T4,Forensics Ledger,Signed timestamped tx appended
+8704,T5,SOC Dispatch,JSON forensic report sent to SOC
+8742,T1,Port Isolation,DROP all packets from DEV_006
+8742,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+8742,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+8742,T4,Forensics Ledger,Signed timestamped tx appended
+8742,T5,SOC Dispatch,JSON forensic report sent to SOC
+8751,T1,Port Isolation,DROP all packets from DEV_001
+8751,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+8751,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+8751,T4,Forensics Ledger,Signed timestamped tx appended
+8751,T5,SOC Dispatch,JSON forensic report sent to SOC
+8764,T1,Port Isolation,DROP all packets from DEV_000
+8764,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+8764,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+8764,T4,Forensics Ledger,Signed timestamped tx appended
+8764,T5,SOC Dispatch,JSON forensic report sent to SOC
+8797,T1,Port Isolation,DROP all packets from DEV_005
+8797,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+8797,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+8797,T4,Forensics Ledger,Signed timestamped tx appended
+8797,T5,SOC Dispatch,JSON forensic report sent to SOC
+8801,T1,Port Isolation,DROP all packets from DEV_002
+8801,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+8801,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+8801,T4,Forensics Ledger,Signed timestamped tx appended
+8801,T5,SOC Dispatch,JSON forensic report sent to SOC
+8854,T1,Port Isolation,DROP all packets from DEV_006
+8854,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+8854,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+8854,T4,Forensics Ledger,Signed timestamped tx appended
+8854,T5,SOC Dispatch,JSON forensic report sent to SOC
+8892,T1,Port Isolation,DROP all packets from DEV_002
+8892,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+8892,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+8892,T4,Forensics Ledger,Signed timestamped tx appended
+8892,T5,SOC Dispatch,JSON forensic report sent to SOC
+8896,T1,Port Isolation,DROP all packets from DEV_006
+8896,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+8896,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+8896,T4,Forensics Ledger,Signed timestamped tx appended
+8896,T5,SOC Dispatch,JSON forensic report sent to SOC
+8904,T1,Port Isolation,DROP all packets from DEV_000
+8904,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+8904,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+8904,T4,Forensics Ledger,Signed timestamped tx appended
+8904,T5,SOC Dispatch,JSON forensic report sent to SOC
+8949,T1,Port Isolation,DROP all packets from DEV_003
+8949,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+8949,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+8949,T4,Forensics Ledger,Signed timestamped tx appended
+8949,T5,SOC Dispatch,JSON forensic report sent to SOC
+9028,T1,Port Isolation,DROP all packets from DEV_005
+9028,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+9028,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+9028,T4,Forensics Ledger,Signed timestamped tx appended
+9028,T5,SOC Dispatch,JSON forensic report sent to SOC
+9082,T1,Port Isolation,DROP all packets from DEV_003
+9082,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9082,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9082,T4,Forensics Ledger,Signed timestamped tx appended
+9082,T5,SOC Dispatch,JSON forensic report sent to SOC
+9120,T1,Port Isolation,DROP all packets from DEV_006
+9120,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9120,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9120,T4,Forensics Ledger,Signed timestamped tx appended
+9120,T5,SOC Dispatch,JSON forensic report sent to SOC
+9123,T1,Port Isolation,DROP all packets from DEV_002
+9123,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9123,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9123,T4,Forensics Ledger,Signed timestamped tx appended
+9123,T5,SOC Dispatch,JSON forensic report sent to SOC
+9127,T1,Port Isolation,DROP all packets from DEV_006
+9127,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9127,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9127,T4,Forensics Ledger,Signed timestamped tx appended
+9127,T5,SOC Dispatch,JSON forensic report sent to SOC
+9141,T1,Port Isolation,DROP all packets from DEV_006
+9141,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9141,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9141,T4,Forensics Ledger,Signed timestamped tx appended
+9141,T5,SOC Dispatch,JSON forensic report sent to SOC
+9157,T1,Port Isolation,DROP all packets from DEV_001
+9157,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+9157,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+9157,T4,Forensics Ledger,Signed timestamped tx appended
+9157,T5,SOC Dispatch,JSON forensic report sent to SOC
+9165,T1,Port Isolation,DROP all packets from DEV_002
+9165,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9165,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9165,T4,Forensics Ledger,Signed timestamped tx appended
+9165,T5,SOC Dispatch,JSON forensic report sent to SOC
+9179,T1,Port Isolation,DROP all packets from DEV_002
+9179,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9179,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9179,T4,Forensics Ledger,Signed timestamped tx appended
+9179,T5,SOC Dispatch,JSON forensic report sent to SOC
+9218,T1,Port Isolation,DROP all packets from DEV_006
+9218,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9218,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9218,T4,Forensics Ledger,Signed timestamped tx appended
+9218,T5,SOC Dispatch,JSON forensic report sent to SOC
+9220,T1,Port Isolation,DROP all packets from DEV_001
+9220,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+9220,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+9220,T4,Forensics Ledger,Signed timestamped tx appended
+9220,T5,SOC Dispatch,JSON forensic report sent to SOC
+9232,T1,Port Isolation,DROP all packets from DEV_006
+9232,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9232,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9232,T4,Forensics Ledger,Signed timestamped tx appended
+9232,T5,SOC Dispatch,JSON forensic report sent to SOC
+9299,T1,Port Isolation,DROP all packets from DEV_003
+9299,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9299,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9299,T4,Forensics Ledger,Signed timestamped tx appended
+9299,T5,SOC Dispatch,JSON forensic report sent to SOC
+9310,T1,Port Isolation,DROP all packets from DEV_000
+9310,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+9310,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+9310,T4,Forensics Ledger,Signed timestamped tx appended
+9310,T5,SOC Dispatch,JSON forensic report sent to SOC
+9314,T1,Port Isolation,DROP all packets from DEV_004
+9314,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9314,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9314,T4,Forensics Ledger,Signed timestamped tx appended
+9314,T5,SOC Dispatch,JSON forensic report sent to SOC
+9335,T1,Port Isolation,DROP all packets from DEV_004
+9335,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9335,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9335,T4,Forensics Ledger,Signed timestamped tx appended
+9335,T5,SOC Dispatch,JSON forensic report sent to SOC
+9358,T1,Port Isolation,DROP all packets from DEV_006
+9358,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9358,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9358,T4,Forensics Ledger,Signed timestamped tx appended
+9358,T5,SOC Dispatch,JSON forensic report sent to SOC
+9362,T1,Port Isolation,DROP all packets from DEV_003
+9362,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9362,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9362,T4,Forensics Ledger,Signed timestamped tx appended
+9362,T5,SOC Dispatch,JSON forensic report sent to SOC
+9420,T1,Port Isolation,DROP all packets from DEV_005
+9420,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+9420,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+9420,T4,Forensics Ledger,Signed timestamped tx appended
+9420,T5,SOC Dispatch,JSON forensic report sent to SOC
+9426,T1,Port Isolation,DROP all packets from DEV_004
+9426,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9426,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9426,T4,Forensics Ledger,Signed timestamped tx appended
+9426,T5,SOC Dispatch,JSON forensic report sent to SOC
+9454,T1,Port Isolation,DROP all packets from DEV_004
+9454,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9454,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9454,T4,Forensics Ledger,Signed timestamped tx appended
+9454,T5,SOC Dispatch,JSON forensic report sent to SOC
+9466,T1,Port Isolation,DROP all packets from DEV_002
+9466,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9466,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9466,T4,Forensics Ledger,Signed timestamped tx appended
+9466,T5,SOC Dispatch,JSON forensic report sent to SOC
+9495,T1,Port Isolation,DROP all packets from DEV_003
+9495,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9495,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9495,T4,Forensics Ledger,Signed timestamped tx appended
+9495,T5,SOC Dispatch,JSON forensic report sent to SOC
+9502,T1,Port Isolation,DROP all packets from DEV_003
+9502,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9502,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9502,T4,Forensics Ledger,Signed timestamped tx appended
+9502,T5,SOC Dispatch,JSON forensic report sent to SOC
+9523,T1,Port Isolation,DROP all packets from DEV_003
+9523,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9523,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9523,T4,Forensics Ledger,Signed timestamped tx appended
+9523,T5,SOC Dispatch,JSON forensic report sent to SOC
+9590,T1,Port Isolation,DROP all packets from DEV_000
+9590,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+9590,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+9590,T4,Forensics Ledger,Signed timestamped tx appended
+9590,T5,SOC Dispatch,JSON forensic report sent to SOC
+9624,T1,Port Isolation,DROP all packets from DEV_006
+9624,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9624,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9624,T4,Forensics Ledger,Signed timestamped tx appended
+9624,T5,SOC Dispatch,JSON forensic report sent to SOC
+9630,T1,Port Isolation,DROP all packets from DEV_005
+9630,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+9630,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+9630,T4,Forensics Ledger,Signed timestamped tx appended
+9630,T5,SOC Dispatch,JSON forensic report sent to SOC
+9633,T1,Port Isolation,DROP all packets from DEV_001
+9633,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+9633,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+9633,T4,Forensics Ledger,Signed timestamped tx appended
+9633,T5,SOC Dispatch,JSON forensic report sent to SOC
+9634,T1,Port Isolation,DROP all packets from DEV_002
+9634,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9634,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9634,T4,Forensics Ledger,Signed timestamped tx appended
+9634,T5,SOC Dispatch,JSON forensic report sent to SOC
+9660,T1,Port Isolation,DROP all packets from DEV_000
+9660,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+9660,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+9660,T4,Forensics Ledger,Signed timestamped tx appended
+9660,T5,SOC Dispatch,JSON forensic report sent to SOC
+9662,T1,Port Isolation,DROP all packets from DEV_002
+9662,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+9662,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+9662,T4,Forensics Ledger,Signed timestamped tx appended
+9662,T5,SOC Dispatch,JSON forensic report sent to SOC
+9668,T1,Port Isolation,DROP all packets from DEV_001
+9668,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+9668,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+9668,T4,Forensics Ledger,Signed timestamped tx appended
+9668,T5,SOC Dispatch,JSON forensic report sent to SOC
+9752,T1,Port Isolation,DROP all packets from DEV_001
+9752,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+9752,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+9752,T4,Forensics Ledger,Signed timestamped tx appended
+9752,T5,SOC Dispatch,JSON forensic report sent to SOC
+9757,T1,Port Isolation,DROP all packets from DEV_006
+9757,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9757,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9757,T4,Forensics Ledger,Signed timestamped tx appended
+9757,T5,SOC Dispatch,JSON forensic report sent to SOC
+9762,T1,Port Isolation,DROP all packets from DEV_004
+9762,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9762,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9762,T4,Forensics Ledger,Signed timestamped tx appended
+9762,T5,SOC Dispatch,JSON forensic report sent to SOC
+9777,T1,Port Isolation,DROP all packets from DEV_005
+9777,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+9777,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+9777,T4,Forensics Ledger,Signed timestamped tx appended
+9777,T5,SOC Dispatch,JSON forensic report sent to SOC
+9790,T1,Port Isolation,DROP all packets from DEV_004
+9790,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9790,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9790,T4,Forensics Ledger,Signed timestamped tx appended
+9790,T5,SOC Dispatch,JSON forensic report sent to SOC
+9800,T1,Port Isolation,DROP all packets from DEV_000
+9800,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+9800,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+9800,T4,Forensics Ledger,Signed timestamped tx appended
+9800,T5,SOC Dispatch,JSON forensic report sent to SOC
+9817,T1,Port Isolation,DROP all packets from DEV_003
+9817,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9817,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9817,T4,Forensics Ledger,Signed timestamped tx appended
+9817,T5,SOC Dispatch,JSON forensic report sent to SOC
+9832,T1,Port Isolation,DROP all packets from DEV_004
+9832,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9832,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9832,T4,Forensics Ledger,Signed timestamped tx appended
+9832,T5,SOC Dispatch,JSON forensic report sent to SOC
+9835,T1,Port Isolation,DROP all packets from DEV_000
+9835,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+9835,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+9835,T4,Forensics Ledger,Signed timestamped tx appended
+9835,T5,SOC Dispatch,JSON forensic report sent to SOC
+9853,T1,Port Isolation,DROP all packets from DEV_004
+9853,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9853,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9853,T4,Forensics Ledger,Signed timestamped tx appended
+9853,T5,SOC Dispatch,JSON forensic report sent to SOC
+9882,T1,Port Isolation,DROP all packets from DEV_005
+9882,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+9882,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+9882,T4,Forensics Ledger,Signed timestamped tx appended
+9882,T5,SOC Dispatch,JSON forensic report sent to SOC
+9888,T1,Port Isolation,DROP all packets from DEV_004
+9888,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+9888,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+9888,T4,Forensics Ledger,Signed timestamped tx appended
+9888,T5,SOC Dispatch,JSON forensic report sent to SOC
+9897,T1,Port Isolation,DROP all packets from DEV_006
+9897,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+9897,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+9897,T4,Forensics Ledger,Signed timestamped tx appended
+9897,T5,SOC Dispatch,JSON forensic report sent to SOC
+9905,T1,Port Isolation,DROP all packets from DEV_000
+9905,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+9905,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+9905,T4,Forensics Ledger,Signed timestamped tx appended
+9905,T5,SOC Dispatch,JSON forensic report sent to SOC
+9915,T1,Port Isolation,DROP all packets from DEV_003
+9915,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+9915,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+9915,T4,Forensics Ledger,Signed timestamped tx appended
+9915,T5,SOC Dispatch,JSON forensic report sent to SOC
+10046,T1,Port Isolation,DROP all packets from DEV_001
+10046,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10046,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10046,T4,Forensics Ledger,Signed timestamped tx appended
+10046,T5,SOC Dispatch,JSON forensic report sent to SOC
+10087,T1,Port Isolation,DROP all packets from DEV_000
+10087,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+10087,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+10087,T4,Forensics Ledger,Signed timestamped tx appended
+10087,T5,SOC Dispatch,JSON forensic report sent to SOC
+10097,T1,Port Isolation,DROP all packets from DEV_003
+10097,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+10097,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+10097,T4,Forensics Ledger,Signed timestamped tx appended
+10097,T5,SOC Dispatch,JSON forensic report sent to SOC
+10143,T1,Port Isolation,DROP all packets from DEV_000
+10143,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+10143,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+10143,T4,Forensics Ledger,Signed timestamped tx appended
+10143,T5,SOC Dispatch,JSON forensic report sent to SOC
+10215,T1,Port Isolation,DROP all packets from DEV_002
+10215,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+10215,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+10215,T4,Forensics Ledger,Signed timestamped tx appended
+10215,T5,SOC Dispatch,JSON forensic report sent to SOC
+10270,T1,Port Isolation,DROP all packets from DEV_001
+10270,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10270,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10270,T4,Forensics Ledger,Signed timestamped tx appended
+10270,T5,SOC Dispatch,JSON forensic report sent to SOC
+10277,T1,Port Isolation,DROP all packets from DEV_001
+10277,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10277,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10277,T4,Forensics Ledger,Signed timestamped tx appended
+10277,T5,SOC Dispatch,JSON forensic report sent to SOC
+10288,T1,Port Isolation,DROP all packets from DEV_005
+10288,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+10288,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+10288,T4,Forensics Ledger,Signed timestamped tx appended
+10288,T5,SOC Dispatch,JSON forensic report sent to SOC
+10302,T1,Port Isolation,DROP all packets from DEV_005
+10302,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+10302,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+10302,T4,Forensics Ledger,Signed timestamped tx appended
+10302,T5,SOC Dispatch,JSON forensic report sent to SOC
+10305,T1,Port Isolation,DROP all packets from DEV_001
+10305,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10305,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10305,T4,Forensics Ledger,Signed timestamped tx appended
+10305,T5,SOC Dispatch,JSON forensic report sent to SOC
+10312,T1,Port Isolation,DROP all packets from DEV_001
+10312,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10312,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10312,T4,Forensics Ledger,Signed timestamped tx appended
+10312,T5,SOC Dispatch,JSON forensic report sent to SOC
+10387,T1,Port Isolation,DROP all packets from DEV_006
+10387,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+10387,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+10387,T4,Forensics Ledger,Signed timestamped tx appended
+10387,T5,SOC Dispatch,JSON forensic report sent to SOC
+10396,T1,Port Isolation,DROP all packets from DEV_001
+10396,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10396,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10396,T4,Forensics Ledger,Signed timestamped tx appended
+10396,T5,SOC Dispatch,JSON forensic report sent to SOC
+10402,T1,Port Isolation,DROP all packets from DEV_000
+10402,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+10402,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+10402,T4,Forensics Ledger,Signed timestamped tx appended
+10402,T5,SOC Dispatch,JSON forensic report sent to SOC
+10438,T1,Port Isolation,DROP all packets from DEV_001
+10438,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10438,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10438,T4,Forensics Ledger,Signed timestamped tx appended
+10438,T5,SOC Dispatch,JSON forensic report sent to SOC
+10448,T1,Port Isolation,DROP all packets from DEV_004
+10448,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+10448,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+10448,T4,Forensics Ledger,Signed timestamped tx appended
+10448,T5,SOC Dispatch,JSON forensic report sent to SOC
+10456,T1,Port Isolation,DROP all packets from DEV_005
+10456,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+10456,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+10456,T4,Forensics Ledger,Signed timestamped tx appended
+10456,T5,SOC Dispatch,JSON forensic report sent to SOC
+10465,T1,Port Isolation,DROP all packets from DEV_000
+10465,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+10465,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+10465,T4,Forensics Ledger,Signed timestamped tx appended
+10465,T5,SOC Dispatch,JSON forensic report sent to SOC
+10547,T1,Port Isolation,DROP all packets from DEV_005
+10547,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+10547,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+10547,T4,Forensics Ledger,Signed timestamped tx appended
+10547,T5,SOC Dispatch,JSON forensic report sent to SOC
+10561,T1,Port Isolation,DROP all packets from DEV_005
+10561,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+10561,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+10561,T4,Forensics Ledger,Signed timestamped tx appended
+10561,T5,SOC Dispatch,JSON forensic report sent to SOC
+10576,T1,Port Isolation,DROP all packets from DEV_006
+10576,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+10576,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+10576,T4,Forensics Ledger,Signed timestamped tx appended
+10576,T5,SOC Dispatch,JSON forensic report sent to SOC
+10606,T1,Port Isolation,DROP all packets from DEV_001
+10606,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10606,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10606,T4,Forensics Ledger,Signed timestamped tx appended
+10606,T5,SOC Dispatch,JSON forensic report sent to SOC
+10616,T1,Port Isolation,DROP all packets from DEV_004
+10616,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+10616,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+10616,T4,Forensics Ledger,Signed timestamped tx appended
+10616,T5,SOC Dispatch,JSON forensic report sent to SOC
+10621,T1,Port Isolation,DROP all packets from DEV_002
+10621,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+10621,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+10621,T4,Forensics Ledger,Signed timestamped tx appended
+10621,T5,SOC Dispatch,JSON forensic report sent to SOC
+10623,T1,Port Isolation,DROP all packets from DEV_004
+10623,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+10623,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+10623,T4,Forensics Ledger,Signed timestamped tx appended
+10623,T5,SOC Dispatch,JSON forensic report sent to SOC
+10663,T1,Port Isolation,DROP all packets from DEV_002
+10663,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+10663,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+10663,T4,Forensics Ledger,Signed timestamped tx appended
+10663,T5,SOC Dispatch,JSON forensic report sent to SOC
+10669,T1,Port Isolation,DROP all packets from DEV_001
+10669,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10669,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10669,T4,Forensics Ledger,Signed timestamped tx appended
+10669,T5,SOC Dispatch,JSON forensic report sent to SOC
+10734,T1,Port Isolation,DROP all packets from DEV_003
+10734,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+10734,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+10734,T4,Forensics Ledger,Signed timestamped tx appended
+10734,T5,SOC Dispatch,JSON forensic report sent to SOC
+10749,T1,Port Isolation,DROP all packets from DEV_004
+10749,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+10749,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+10749,T4,Forensics Ledger,Signed timestamped tx appended
+10749,T5,SOC Dispatch,JSON forensic report sent to SOC
+10837,T1,Port Isolation,DROP all packets from DEV_001
+10837,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+10837,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+10837,T4,Forensics Ledger,Signed timestamped tx appended
+10837,T5,SOC Dispatch,JSON forensic report sent to SOC
+10847,T1,Port Isolation,DROP all packets from DEV_004
+10847,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+10847,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+10847,T4,Forensics Ledger,Signed timestamped tx appended
+10847,T5,SOC Dispatch,JSON forensic report sent to SOC
+10901,T1,Port Isolation,DROP all packets from DEV_002
+10901,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+10901,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+10901,T4,Forensics Ledger,Signed timestamped tx appended
+10901,T5,SOC Dispatch,JSON forensic report sent to SOC
+10925,T1,Port Isolation,DROP all packets from DEV_005
+10925,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+10925,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+10925,T4,Forensics Ledger,Signed timestamped tx appended
+10925,T5,SOC Dispatch,JSON forensic report sent to SOC
+10930,T1,Port Isolation,DROP all packets from DEV_003
+10930,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+10930,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+10930,T4,Forensics Ledger,Signed timestamped tx appended
+10930,T5,SOC Dispatch,JSON forensic report sent to SOC
+10951,T1,Port Isolation,DROP all packets from DEV_003
+10951,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+10951,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+10951,T4,Forensics Ledger,Signed timestamped tx appended
+10951,T5,SOC Dispatch,JSON forensic report sent to SOC
+11005,T1,Port Isolation,DROP all packets from DEV_001
+11005,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+11005,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+11005,T4,Forensics Ledger,Signed timestamped tx appended
+11005,T5,SOC Dispatch,JSON forensic report sent to SOC
+11024,T1,Port Isolation,DROP all packets from DEV_006
+11024,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11024,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11024,T4,Forensics Ledger,Signed timestamped tx appended
+11024,T5,SOC Dispatch,JSON forensic report sent to SOC
+11028,T1,Port Isolation,DROP all packets from DEV_003
+11028,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+11028,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+11028,T4,Forensics Ledger,Signed timestamped tx appended
+11028,T5,SOC Dispatch,JSON forensic report sent to SOC
+11073,T1,Port Isolation,DROP all packets from DEV_006
+11073,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11073,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11073,T4,Forensics Ledger,Signed timestamped tx appended
+11073,T5,SOC Dispatch,JSON forensic report sent to SOC
+11134,T1,Port Isolation,DROP all packets from DEV_004
+11134,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+11134,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+11134,T4,Forensics Ledger,Signed timestamped tx appended
+11134,T5,SOC Dispatch,JSON forensic report sent to SOC
+11136,T1,Port Isolation,DROP all packets from DEV_006
+11136,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11136,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11136,T4,Forensics Ledger,Signed timestamped tx appended
+11136,T5,SOC Dispatch,JSON forensic report sent to SOC
+11153,T1,Port Isolation,DROP all packets from DEV_002
+11153,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11153,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11153,T4,Forensics Ledger,Signed timestamped tx appended
+11153,T5,SOC Dispatch,JSON forensic report sent to SOC
+11154,T1,Port Isolation,DROP all packets from DEV_003
+11154,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+11154,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+11154,T4,Forensics Ledger,Signed timestamped tx appended
+11154,T5,SOC Dispatch,JSON forensic report sent to SOC
+11181,T1,Port Isolation,DROP all packets from DEV_002
+11181,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11181,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11181,T4,Forensics Ledger,Signed timestamped tx appended
+11181,T5,SOC Dispatch,JSON forensic report sent to SOC
+11191,T1,Port Isolation,DROP all packets from DEV_005
+11191,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+11191,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+11191,T4,Forensics Ledger,Signed timestamped tx appended
+11191,T5,SOC Dispatch,JSON forensic report sent to SOC
+11198,T1,Port Isolation,DROP all packets from DEV_005
+11198,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+11198,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+11198,T4,Forensics Ledger,Signed timestamped tx appended
+11198,T5,SOC Dispatch,JSON forensic report sent to SOC
+11231,T1,Port Isolation,DROP all packets from DEV_003
+11231,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+11231,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+11231,T4,Forensics Ledger,Signed timestamped tx appended
+11231,T5,SOC Dispatch,JSON forensic report sent to SOC
+11241,T1,Port Isolation,DROP all packets from DEV_006
+11241,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11241,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11241,T4,Forensics Ledger,Signed timestamped tx appended
+11241,T5,SOC Dispatch,JSON forensic report sent to SOC
+11244,T1,Port Isolation,DROP all packets from DEV_002
+11244,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11244,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11244,T4,Forensics Ledger,Signed timestamped tx appended
+11244,T5,SOC Dispatch,JSON forensic report sent to SOC
+11285,T1,Port Isolation,DROP all packets from DEV_001
+11285,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+11285,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+11285,T4,Forensics Ledger,Signed timestamped tx appended
+11285,T5,SOC Dispatch,JSON forensic report sent to SOC
+11340,T1,Port Isolation,DROP all packets from DEV_000
+11340,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+11340,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+11340,T4,Forensics Ledger,Signed timestamped tx appended
+11340,T5,SOC Dispatch,JSON forensic report sent to SOC
+11349,T1,Port Isolation,DROP all packets from DEV_002
+11349,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11349,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11349,T4,Forensics Ledger,Signed timestamped tx appended
+11349,T5,SOC Dispatch,JSON forensic report sent to SOC
+11484,T1,Port Isolation,DROP all packets from DEV_004
+11484,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+11484,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+11484,T4,Forensics Ledger,Signed timestamped tx appended
+11484,T5,SOC Dispatch,JSON forensic report sent to SOC
+11521,T1,Port Isolation,DROP all packets from DEV_006
+11521,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11521,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11521,T4,Forensics Ledger,Signed timestamped tx appended
+11521,T5,SOC Dispatch,JSON forensic report sent to SOC
+11540,T1,Port Isolation,DROP all packets from DEV_004
+11540,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+11540,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+11540,T4,Forensics Ledger,Signed timestamped tx appended
+11540,T5,SOC Dispatch,JSON forensic report sent to SOC
+11575,T1,Port Isolation,DROP all packets from DEV_004
+11575,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+11575,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+11575,T4,Forensics Ledger,Signed timestamped tx appended
+11575,T5,SOC Dispatch,JSON forensic report sent to SOC
+11590,T1,Port Isolation,DROP all packets from DEV_005
+11590,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+11590,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+11590,T4,Forensics Ledger,Signed timestamped tx appended
+11590,T5,SOC Dispatch,JSON forensic report sent to SOC
+11650,T1,Port Isolation,DROP all packets from DEV_002
+11650,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11650,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11650,T4,Forensics Ledger,Signed timestamped tx appended
+11650,T5,SOC Dispatch,JSON forensic report sent to SOC
+11675,T1,Port Isolation,DROP all packets from DEV_006
+11675,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11675,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11675,T4,Forensics Ledger,Signed timestamped tx appended
+11675,T5,SOC Dispatch,JSON forensic report sent to SOC
+11678,T1,Port Isolation,DROP all packets from DEV_002
+11678,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11678,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11678,T4,Forensics Ledger,Signed timestamped tx appended
+11678,T5,SOC Dispatch,JSON forensic report sent to SOC
+11717,T1,Port Isolation,DROP all packets from DEV_006
+11717,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11717,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11717,T4,Forensics Ledger,Signed timestamped tx appended
+11717,T5,SOC Dispatch,JSON forensic report sent to SOC
+11733,T1,Port Isolation,DROP all packets from DEV_001
+11733,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+11733,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+11733,T4,Forensics Ledger,Signed timestamped tx appended
+11733,T5,SOC Dispatch,JSON forensic report sent to SOC
+11859,T1,Port Isolation,DROP all packets from DEV_001
+11859,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+11859,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+11859,T4,Forensics Ledger,Signed timestamped tx appended
+11859,T5,SOC Dispatch,JSON forensic report sent to SOC
+11868,T1,Port Isolation,DROP all packets from DEV_003
+11868,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+11868,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+11868,T4,Forensics Ledger,Signed timestamped tx appended
+11868,T5,SOC Dispatch,JSON forensic report sent to SOC
+11883,T1,Port Isolation,DROP all packets from DEV_004
+11883,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+11883,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+11883,T4,Forensics Ledger,Signed timestamped tx appended
+11883,T5,SOC Dispatch,JSON forensic report sent to SOC
+11912,T1,Port Isolation,DROP all packets from DEV_005
+11912,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+11912,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+11912,T4,Forensics Ledger,Signed timestamped tx appended
+11912,T5,SOC Dispatch,JSON forensic report sent to SOC
+11915,T1,Port Isolation,DROP all packets from DEV_001
+11915,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+11915,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+11915,T4,Forensics Ledger,Signed timestamped tx appended
+11915,T5,SOC Dispatch,JSON forensic report sent to SOC
+11916,T1,Port Isolation,DROP all packets from DEV_002
+11916,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11916,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11916,T4,Forensics Ledger,Signed timestamped tx appended
+11916,T5,SOC Dispatch,JSON forensic report sent to SOC
+11922,T1,Port Isolation,DROP all packets from DEV_001
+11922,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+11922,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+11922,T4,Forensics Ledger,Signed timestamped tx appended
+11922,T5,SOC Dispatch,JSON forensic report sent to SOC
+11930,T1,Port Isolation,DROP all packets from DEV_002
+11930,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+11930,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+11930,T4,Forensics Ledger,Signed timestamped tx appended
+11930,T5,SOC Dispatch,JSON forensic report sent to SOC
+11973,T1,Port Isolation,DROP all packets from DEV_003
+11973,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+11973,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+11973,T4,Forensics Ledger,Signed timestamped tx appended
+11973,T5,SOC Dispatch,JSON forensic report sent to SOC
+11976,T1,Port Isolation,DROP all packets from DEV_006
+11976,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+11976,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+11976,T4,Forensics Ledger,Signed timestamped tx appended
+11976,T5,SOC Dispatch,JSON forensic report sent to SOC
+12005,T1,Port Isolation,DROP all packets from DEV_000
+12005,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12005,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12005,T4,Forensics Ledger,Signed timestamped tx appended
+12005,T5,SOC Dispatch,JSON forensic report sent to SOC
+12009,T1,Port Isolation,DROP all packets from DEV_004
+12009,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12009,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12009,T4,Forensics Ledger,Signed timestamped tx appended
+12009,T5,SOC Dispatch,JSON forensic report sent to SOC
+12057,T1,Port Isolation,DROP all packets from DEV_003
+12057,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+12057,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+12057,T4,Forensics Ledger,Signed timestamped tx appended
+12057,T5,SOC Dispatch,JSON forensic report sent to SOC
+12058,T1,Port Isolation,DROP all packets from DEV_004
+12058,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12058,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12058,T4,Forensics Ledger,Signed timestamped tx appended
+12058,T5,SOC Dispatch,JSON forensic report sent to SOC
+12071,T1,Port Isolation,DROP all packets from DEV_003
+12071,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+12071,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+12071,T4,Forensics Ledger,Signed timestamped tx appended
+12071,T5,SOC Dispatch,JSON forensic report sent to SOC
+12072,T1,Port Isolation,DROP all packets from DEV_004
+12072,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12072,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12072,T4,Forensics Ledger,Signed timestamped tx appended
+12072,T5,SOC Dispatch,JSON forensic report sent to SOC
+12073,T1,Port Isolation,DROP all packets from DEV_005
+12073,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12073,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12073,T4,Forensics Ledger,Signed timestamped tx appended
+12073,T5,SOC Dispatch,JSON forensic report sent to SOC
+12082,T1,Port Isolation,DROP all packets from DEV_000
+12082,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12082,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12082,T4,Forensics Ledger,Signed timestamped tx appended
+12082,T5,SOC Dispatch,JSON forensic report sent to SOC
+12089,T1,Port Isolation,DROP all packets from DEV_000
+12089,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12089,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12089,T4,Forensics Ledger,Signed timestamped tx appended
+12089,T5,SOC Dispatch,JSON forensic report sent to SOC
+12129,T1,Port Isolation,DROP all packets from DEV_005
+12129,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12129,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12129,T4,Forensics Ledger,Signed timestamped tx appended
+12129,T5,SOC Dispatch,JSON forensic report sent to SOC
+12136,T1,Port Isolation,DROP all packets from DEV_005
+12136,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12136,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12136,T4,Forensics Ledger,Signed timestamped tx appended
+12136,T5,SOC Dispatch,JSON forensic report sent to SOC
+12173,T1,Port Isolation,DROP all packets from DEV_000
+12173,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12173,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12173,T4,Forensics Ledger,Signed timestamped tx appended
+12173,T5,SOC Dispatch,JSON forensic report sent to SOC
+12178,T1,Port Isolation,DROP all packets from DEV_005
+12178,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12178,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12178,T4,Forensics Ledger,Signed timestamped tx appended
+12178,T5,SOC Dispatch,JSON forensic report sent to SOC
+12180,T1,Port Isolation,DROP all packets from DEV_000
+12180,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12180,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12180,T4,Forensics Ledger,Signed timestamped tx appended
+12180,T5,SOC Dispatch,JSON forensic report sent to SOC
+12191,T1,Port Isolation,DROP all packets from DEV_004
+12191,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12191,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12191,T4,Forensics Ledger,Signed timestamped tx appended
+12191,T5,SOC Dispatch,JSON forensic report sent to SOC
+12255,T1,Port Isolation,DROP all packets from DEV_005
+12255,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12255,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12255,T4,Forensics Ledger,Signed timestamped tx appended
+12255,T5,SOC Dispatch,JSON forensic report sent to SOC
+12269,T1,Port Isolation,DROP all packets from DEV_005
+12269,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12269,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12269,T4,Forensics Ledger,Signed timestamped tx appended
+12269,T5,SOC Dispatch,JSON forensic report sent to SOC
+12271,T1,Port Isolation,DROP all packets from DEV_000
+12271,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12271,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12271,T4,Forensics Ledger,Signed timestamped tx appended
+12271,T5,SOC Dispatch,JSON forensic report sent to SOC
+12301,T1,Port Isolation,DROP all packets from DEV_002
+12301,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+12301,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+12301,T4,Forensics Ledger,Signed timestamped tx appended
+12301,T5,SOC Dispatch,JSON forensic report sent to SOC
+12332,T1,Port Isolation,DROP all packets from DEV_005
+12332,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12332,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12332,T4,Forensics Ledger,Signed timestamped tx appended
+12332,T5,SOC Dispatch,JSON forensic report sent to SOC
+12384,T1,Port Isolation,DROP all packets from DEV_001
+12384,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12384,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12384,T4,Forensics Ledger,Signed timestamped tx appended
+12384,T5,SOC Dispatch,JSON forensic report sent to SOC
+12398,T1,Port Isolation,DROP all packets from DEV_001
+12398,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12398,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12398,T4,Forensics Ledger,Signed timestamped tx appended
+12398,T5,SOC Dispatch,JSON forensic report sent to SOC
+12409,T1,Port Isolation,DROP all packets from DEV_005
+12409,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12409,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12409,T4,Forensics Ledger,Signed timestamped tx appended
+12409,T5,SOC Dispatch,JSON forensic report sent to SOC
+12463,T1,Port Isolation,DROP all packets from DEV_003
+12463,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+12463,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+12463,T4,Forensics Ledger,Signed timestamped tx appended
+12463,T5,SOC Dispatch,JSON forensic report sent to SOC
+12545,T1,Port Isolation,DROP all packets from DEV_001
+12545,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12545,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12545,T4,Forensics Ledger,Signed timestamped tx appended
+12545,T5,SOC Dispatch,JSON forensic report sent to SOC
+12567,T1,Port Isolation,DROP all packets from DEV_002
+12567,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+12567,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+12567,T4,Forensics Ledger,Signed timestamped tx appended
+12567,T5,SOC Dispatch,JSON forensic report sent to SOC
+12590,T1,Port Isolation,DROP all packets from DEV_004
+12590,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12590,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12590,T4,Forensics Ledger,Signed timestamped tx appended
+12590,T5,SOC Dispatch,JSON forensic report sent to SOC
+12667,T1,Port Isolation,DROP all packets from DEV_004
+12667,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12667,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12667,T4,Forensics Ledger,Signed timestamped tx appended
+12667,T5,SOC Dispatch,JSON forensic report sent to SOC
+12671,T1,Port Isolation,DROP all packets from DEV_001
+12671,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12671,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12671,T4,Forensics Ledger,Signed timestamped tx appended
+12671,T5,SOC Dispatch,JSON forensic report sent to SOC
+12681,T1,Port Isolation,DROP all packets from DEV_004
+12681,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12681,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12681,T4,Forensics Ledger,Signed timestamped tx appended
+12681,T5,SOC Dispatch,JSON forensic report sent to SOC
+12727,T1,Port Isolation,DROP all packets from DEV_001
+12727,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12727,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12727,T4,Forensics Ledger,Signed timestamped tx appended
+12727,T5,SOC Dispatch,JSON forensic report sent to SOC
+12736,T1,Port Isolation,DROP all packets from DEV_003
+12736,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+12736,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+12736,T4,Forensics Ledger,Signed timestamped tx appended
+12736,T5,SOC Dispatch,JSON forensic report sent to SOC
+12745,T1,Port Isolation,DROP all packets from DEV_005
+12745,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12745,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12745,T4,Forensics Ledger,Signed timestamped tx appended
+12745,T5,SOC Dispatch,JSON forensic report sent to SOC
+12749,T1,Port Isolation,DROP all packets from DEV_002
+12749,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+12749,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+12749,T4,Forensics Ledger,Signed timestamped tx appended
+12749,T5,SOC Dispatch,JSON forensic report sent to SOC
+12756,T1,Port Isolation,DROP all packets from DEV_002
+12756,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+12756,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+12756,T4,Forensics Ledger,Signed timestamped tx appended
+12756,T5,SOC Dispatch,JSON forensic report sent to SOC
+12762,T1,Port Isolation,DROP all packets from DEV_001
+12762,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12762,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12762,T4,Forensics Ledger,Signed timestamped tx appended
+12762,T5,SOC Dispatch,JSON forensic report sent to SOC
+12799,T1,Port Isolation,DROP all packets from DEV_003
+12799,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+12799,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+12799,T4,Forensics Ledger,Signed timestamped tx appended
+12799,T5,SOC Dispatch,JSON forensic report sent to SOC
+12825,T1,Port Isolation,DROP all packets from DEV_001
+12825,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12825,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12825,T4,Forensics Ledger,Signed timestamped tx appended
+12825,T5,SOC Dispatch,JSON forensic report sent to SOC
+12861,T1,Port Isolation,DROP all packets from DEV_002
+12861,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+12861,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+12861,T4,Forensics Ledger,Signed timestamped tx appended
+12861,T5,SOC Dispatch,JSON forensic report sent to SOC
+12867,T1,Port Isolation,DROP all packets from DEV_001
+12867,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12867,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12867,T4,Forensics Ledger,Signed timestamped tx appended
+12867,T5,SOC Dispatch,JSON forensic report sent to SOC
+12905,T1,Port Isolation,DROP all packets from DEV_004
+12905,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12905,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12905,T4,Forensics Ledger,Signed timestamped tx appended
+12905,T5,SOC Dispatch,JSON forensic report sent to SOC
+12934,T1,Port Isolation,DROP all packets from DEV_005
+12934,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+12934,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+12934,T4,Forensics Ledger,Signed timestamped tx appended
+12934,T5,SOC Dispatch,JSON forensic report sent to SOC
+12954,T1,Port Isolation,DROP all packets from DEV_004
+12954,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+12954,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+12954,T4,Forensics Ledger,Signed timestamped tx appended
+12954,T5,SOC Dispatch,JSON forensic report sent to SOC
+12959,T1,Port Isolation,DROP all packets from DEV_002
+12959,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+12959,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+12959,T4,Forensics Ledger,Signed timestamped tx appended
+12959,T5,SOC Dispatch,JSON forensic report sent to SOC
+12965,T1,Port Isolation,DROP all packets from DEV_001
+12965,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+12965,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+12965,T4,Forensics Ledger,Signed timestamped tx appended
+12965,T5,SOC Dispatch,JSON forensic report sent to SOC
+12971,T1,Port Isolation,DROP all packets from DEV_000
+12971,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+12971,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+12971,T4,Forensics Ledger,Signed timestamped tx appended
+12971,T5,SOC Dispatch,JSON forensic report sent to SOC
+12995,T1,Port Isolation,DROP all packets from DEV_003
+12995,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+12995,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+12995,T4,Forensics Ledger,Signed timestamped tx appended
+12995,T5,SOC Dispatch,JSON forensic report sent to SOC
+13016,T1,Port Isolation,DROP all packets from DEV_003
+13016,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+13016,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+13016,T4,Forensics Ledger,Signed timestamped tx appended
+13016,T5,SOC Dispatch,JSON forensic report sent to SOC
+13054,T1,Port Isolation,DROP all packets from DEV_006
+13054,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+13054,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+13054,T4,Forensics Ledger,Signed timestamped tx appended
+13054,T5,SOC Dispatch,JSON forensic report sent to SOC
+13078,T1,Port Isolation,DROP all packets from DEV_002
+13078,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13078,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13078,T4,Forensics Ledger,Signed timestamped tx appended
+13078,T5,SOC Dispatch,JSON forensic report sent to SOC
+13084,T1,Port Isolation,DROP all packets from DEV_001
+13084,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+13084,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+13084,T4,Forensics Ledger,Signed timestamped tx appended
+13084,T5,SOC Dispatch,JSON forensic report sent to SOC
+13088,T1,Port Isolation,DROP all packets from DEV_005
+13088,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+13088,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+13088,T4,Forensics Ledger,Signed timestamped tx appended
+13088,T5,SOC Dispatch,JSON forensic report sent to SOC
+13167,T1,Port Isolation,DROP all packets from DEV_000
+13167,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+13167,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+13167,T4,Forensics Ledger,Signed timestamped tx appended
+13167,T5,SOC Dispatch,JSON forensic report sent to SOC
+13174,T1,Port Isolation,DROP all packets from DEV_000
+13174,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+13174,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+13174,T4,Forensics Ledger,Signed timestamped tx appended
+13174,T5,SOC Dispatch,JSON forensic report sent to SOC
+13185,T1,Port Isolation,DROP all packets from DEV_004
+13185,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13185,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13185,T4,Forensics Ledger,Signed timestamped tx appended
+13185,T5,SOC Dispatch,JSON forensic report sent to SOC
+13218,T1,Port Isolation,DROP all packets from DEV_002
+13218,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13218,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13218,T4,Forensics Ledger,Signed timestamped tx appended
+13218,T5,SOC Dispatch,JSON forensic report sent to SOC
+13220,T1,Port Isolation,DROP all packets from DEV_004
+13220,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13220,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13220,T4,Forensics Ledger,Signed timestamped tx appended
+13220,T5,SOC Dispatch,JSON forensic report sent to SOC
+13234,T1,Port Isolation,DROP all packets from DEV_004
+13234,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13234,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13234,T4,Forensics Ledger,Signed timestamped tx appended
+13234,T5,SOC Dispatch,JSON forensic report sent to SOC
+13254,T1,Port Isolation,DROP all packets from DEV_003
+13254,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+13254,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+13254,T4,Forensics Ledger,Signed timestamped tx appended
+13254,T5,SOC Dispatch,JSON forensic report sent to SOC
+13275,T1,Port Isolation,DROP all packets from DEV_003
+13275,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+13275,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+13275,T4,Forensics Ledger,Signed timestamped tx appended
+13275,T5,SOC Dispatch,JSON forensic report sent to SOC
+13330,T1,Port Isolation,DROP all packets from DEV_002
+13330,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13330,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13330,T4,Forensics Ledger,Signed timestamped tx appended
+13330,T5,SOC Dispatch,JSON forensic report sent to SOC
+13347,T1,Port Isolation,DROP all packets from DEV_005
+13347,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+13347,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+13347,T4,Forensics Ledger,Signed timestamped tx appended
+13347,T5,SOC Dispatch,JSON forensic report sent to SOC
+13376,T1,Port Isolation,DROP all packets from DEV_006
+13376,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+13376,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+13376,T4,Forensics Ledger,Signed timestamped tx appended
+13376,T5,SOC Dispatch,JSON forensic report sent to SOC
+13416,T1,Port Isolation,DROP all packets from DEV_004
+13416,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13416,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13416,T4,Forensics Ledger,Signed timestamped tx appended
+13416,T5,SOC Dispatch,JSON forensic report sent to SOC
+13421,T1,Port Isolation,DROP all packets from DEV_002
+13421,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13421,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13421,T4,Forensics Ledger,Signed timestamped tx appended
+13421,T5,SOC Dispatch,JSON forensic report sent to SOC
+13430,T1,Port Isolation,DROP all packets from DEV_004
+13430,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13430,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13430,T4,Forensics Ledger,Signed timestamped tx appended
+13430,T5,SOC Dispatch,JSON forensic report sent to SOC
+13431,T1,Port Isolation,DROP all packets from DEV_005
+13431,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+13431,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+13431,T4,Forensics Ledger,Signed timestamped tx appended
+13431,T5,SOC Dispatch,JSON forensic report sent to SOC
+13454,T1,Port Isolation,DROP all packets from DEV_000
+13454,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+13454,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+13454,T4,Forensics Ledger,Signed timestamped tx appended
+13454,T5,SOC Dispatch,JSON forensic report sent to SOC
+13498,T1,Port Isolation,DROP all packets from DEV_002
+13498,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13498,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13498,T4,Forensics Ledger,Signed timestamped tx appended
+13498,T5,SOC Dispatch,JSON forensic report sent to SOC
+13499,T1,Port Isolation,DROP all packets from DEV_003
+13499,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+13499,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+13499,T4,Forensics Ledger,Signed timestamped tx appended
+13499,T5,SOC Dispatch,JSON forensic report sent to SOC
+13522,T1,Port Isolation,DROP all packets from DEV_005
+13522,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+13522,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+13522,T4,Forensics Ledger,Signed timestamped tx appended
+13522,T5,SOC Dispatch,JSON forensic report sent to SOC
+13528,T1,Port Isolation,DROP all packets from DEV_004
+13528,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13528,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13528,T4,Forensics Ledger,Signed timestamped tx appended
+13528,T5,SOC Dispatch,JSON forensic report sent to SOC
+13540,T1,Port Isolation,DROP all packets from DEV_002
+13540,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13540,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13540,T4,Forensics Ledger,Signed timestamped tx appended
+13540,T5,SOC Dispatch,JSON forensic report sent to SOC
+13547,T1,Port Isolation,DROP all packets from DEV_002
+13547,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13547,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13547,T4,Forensics Ledger,Signed timestamped tx appended
+13547,T5,SOC Dispatch,JSON forensic report sent to SOC
+13563,T1,Port Isolation,DROP all packets from DEV_004
+13563,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13563,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13563,T4,Forensics Ledger,Signed timestamped tx appended
+13563,T5,SOC Dispatch,JSON forensic report sent to SOC
+13575,T1,Port Isolation,DROP all packets from DEV_002
+13575,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13575,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13575,T4,Forensics Ledger,Signed timestamped tx appended
+13575,T5,SOC Dispatch,JSON forensic report sent to SOC
+13613,T1,Port Isolation,DROP all packets from DEV_005
+13613,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+13613,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+13613,T4,Forensics Ledger,Signed timestamped tx appended
+13613,T5,SOC Dispatch,JSON forensic report sent to SOC
+13615,T1,Port Isolation,DROP all packets from DEV_000
+13615,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+13615,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+13615,T4,Forensics Ledger,Signed timestamped tx appended
+13615,T5,SOC Dispatch,JSON forensic report sent to SOC
+13635,T1,Port Isolation,DROP all packets from DEV_006
+13635,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+13635,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+13635,T4,Forensics Ledger,Signed timestamped tx appended
+13635,T5,SOC Dispatch,JSON forensic report sent to SOC
+13664,T1,Port Isolation,DROP all packets from DEV_000
+13664,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+13664,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+13664,T4,Forensics Ledger,Signed timestamped tx appended
+13664,T5,SOC Dispatch,JSON forensic report sent to SOC
+13691,T1,Port Isolation,DROP all packets from DEV_006
+13691,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+13691,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+13691,T4,Forensics Ledger,Signed timestamped tx appended
+13691,T5,SOC Dispatch,JSON forensic report sent to SOC
+13701,T1,Port Isolation,DROP all packets from DEV_002
+13701,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13701,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13701,T4,Forensics Ledger,Signed timestamped tx appended
+13701,T5,SOC Dispatch,JSON forensic report sent to SOC
+13796,T1,Port Isolation,DROP all packets from DEV_006
+13796,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+13796,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+13796,T4,Forensics Ledger,Signed timestamped tx appended
+13796,T5,SOC Dispatch,JSON forensic report sent to SOC
+13808,T1,Port Isolation,DROP all packets from DEV_004
+13808,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13808,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13808,T4,Forensics Ledger,Signed timestamped tx appended
+13808,T5,SOC Dispatch,JSON forensic report sent to SOC
+13813,T1,Port Isolation,DROP all packets from DEV_002
+13813,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13813,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13813,T4,Forensics Ledger,Signed timestamped tx appended
+13813,T5,SOC Dispatch,JSON forensic report sent to SOC
+13814,T1,Port Isolation,DROP all packets from DEV_003
+13814,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+13814,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+13814,T4,Forensics Ledger,Signed timestamped tx appended
+13814,T5,SOC Dispatch,JSON forensic report sent to SOC
+13868,T1,Port Isolation,DROP all packets from DEV_001
+13868,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+13868,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+13868,T4,Forensics Ledger,Signed timestamped tx appended
+13868,T5,SOC Dispatch,JSON forensic report sent to SOC
+13878,T1,Port Isolation,DROP all packets from DEV_004
+13878,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+13878,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+13878,T4,Forensics Ledger,Signed timestamped tx appended
+13878,T5,SOC Dispatch,JSON forensic report sent to SOC
+13929,T1,Port Isolation,DROP all packets from DEV_006
+13929,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+13929,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+13929,T4,Forensics Ledger,Signed timestamped tx appended
+13929,T5,SOC Dispatch,JSON forensic report sent to SOC
+13988,T1,Port Isolation,DROP all packets from DEV_002
+13988,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+13988,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+13988,T4,Forensics Ledger,Signed timestamped tx appended
+13988,T5,SOC Dispatch,JSON forensic report sent to SOC
+14013,T1,Port Isolation,DROP all packets from DEV_006
+14013,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+14013,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+14013,T4,Forensics Ledger,Signed timestamped tx appended
+14013,T5,SOC Dispatch,JSON forensic report sent to SOC
+14014,T1,Port Isolation,DROP all packets from DEV_000
+14014,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+14014,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+14014,T4,Forensics Ledger,Signed timestamped tx appended
+14014,T5,SOC Dispatch,JSON forensic report sent to SOC
+14037,T1,Port Isolation,DROP all packets from DEV_002
+14037,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+14037,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+14037,T4,Forensics Ledger,Signed timestamped tx appended
+14037,T5,SOC Dispatch,JSON forensic report sent to SOC
+14054,T1,Port Isolation,DROP all packets from DEV_005
+14054,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+14054,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+14054,T4,Forensics Ledger,Signed timestamped tx appended
+14054,T5,SOC Dispatch,JSON forensic report sent to SOC
+14073,T1,Port Isolation,DROP all packets from DEV_003
+14073,T2,Trust Score Zero,T[DEV_003] <- 0 on-chain
+14073,T3,Peer Alert,Broadcast DEV_003 to all Fabric nodes
+14073,T4,Forensics Ledger,Signed timestamped tx appended
+14073,T5,SOC Dispatch,JSON forensic report sent to SOC
+14076,T1,Port Isolation,DROP all packets from DEV_006
+14076,T2,Trust Score Zero,T[DEV_006] <- 0 on-chain
+14076,T3,Peer Alert,Broadcast DEV_006 to all Fabric nodes
+14076,T4,Forensics Ledger,Signed timestamped tx appended
+14076,T5,SOC Dispatch,JSON forensic report sent to SOC
+14078,T1,Port Isolation,DROP all packets from DEV_001
+14078,T2,Trust Score Zero,T[DEV_001] <- 0 on-chain
+14078,T3,Peer Alert,Broadcast DEV_001 to all Fabric nodes
+14078,T4,Forensics Ledger,Signed timestamped tx appended
+14078,T5,SOC Dispatch,JSON forensic report sent to SOC
+14082,T1,Port Isolation,DROP all packets from DEV_005
+14082,T2,Trust Score Zero,T[DEV_005] <- 0 on-chain
+14082,T3,Peer Alert,Broadcast DEV_005 to all Fabric nodes
+14082,T4,Forensics Ledger,Signed timestamped tx appended
+14082,T5,SOC Dispatch,JSON forensic report sent to SOC
+14123,T1,Port Isolation,DROP all packets from DEV_004
+14123,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+14123,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+14123,T4,Forensics Ledger,Signed timestamped tx appended
+14123,T5,SOC Dispatch,JSON forensic report sent to SOC
+14140,T1,Port Isolation,DROP all packets from DEV_000
+14140,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+14140,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+14140,T4,Forensics Ledger,Signed timestamped tx appended
+14140,T5,SOC Dispatch,JSON forensic report sent to SOC
+14142,T1,Port Isolation,DROP all packets from DEV_002
+14142,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+14142,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+14142,T4,Forensics Ledger,Signed timestamped tx appended
+14142,T5,SOC Dispatch,JSON forensic report sent to SOC
+14170,T1,Port Isolation,DROP all packets from DEV_002
+14170,T2,Trust Score Zero,T[DEV_002] <- 0 on-chain
+14170,T3,Peer Alert,Broadcast DEV_002 to all Fabric nodes
+14170,T4,Forensics Ledger,Signed timestamped tx appended
+14170,T5,SOC Dispatch,JSON forensic report sent to SOC
+14193,T1,Port Isolation,DROP all packets from DEV_004
+14193,T2,Trust Score Zero,T[DEV_004] <- 0 on-chain
+14193,T3,Peer Alert,Broadcast DEV_004 to all Fabric nodes
+14193,T4,Forensics Ledger,Signed timestamped tx appended
+14193,T5,SOC Dispatch,JSON forensic report sent to SOC
+14238,T1,Port Isolation,DROP all packets from DEV_000
+14238,T2,Trust Score Zero,T[DEV_000] <- 0 on-chain
+14238,T3,Peer Alert,Broadcast DEV_000 to all Fabric nodes
+14238,T4,Forensics Ledger,Signed timestamped tx appended
+14238,T5,SOC Dispatch,JSON forensic report sent to SOC

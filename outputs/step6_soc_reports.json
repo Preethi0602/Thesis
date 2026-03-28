@@ -1,0 +1,92 @@
+[
+  {
+    "incident_id": "INC_000009",
+    "device_id": "DEV_002",
+    "risk_score": 0.9568,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_9"
+  },
+  {
+    "incident_id": "INC_000056",
+    "device_id": "DEV_000",
+    "risk_score": 0.9673,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_56"
+  },
+  {
+    "incident_id": "INC_000080",
+    "device_id": "DEV_003",
+    "risk_score": 0.892,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_80"
+  },
+  {
+    "incident_id": "INC_000085",
+    "device_id": "DEV_001",
+    "risk_score": 0.4431,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_85"
+  },
+  {
+    "incident_id": "INC_000091",
+    "device_id": "DEV_000",
+    "risk_score": 0.7963,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_91"
+  },
+  {
+    "incident_id": "INC_000119",
+    "device_id": "DEV_000",
+    "risk_score": 0.8754,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_119"
+  },
+  {
+    "incident_id": "INC_000128",
+    "device_id": "DEV_002",
+    "risk_score": 0.9459,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_128"
+  },
+  {
+    "incident_id": "INC_000147",
+    "device_id": "DEV_000",
+    "risk_score": 0.7474,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_147"
+  },
+  {
+    "incident_id": "INC_000188",
+    "device_id": "DEV_006",
+    "risk_score": 0.974,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_188"
+  },
+  {
+    "incident_id": "INC_000194",
+    "device_id": "DEV_005",
+    "risk_score": 0.9281,
+    "threshold": 0.4,
+    "verdict": "DENY",
+    "timestamp": "2026-03-20T21:52:40.150867",
+    "chain_custody": "ledger_tx_194"
+  }
+]

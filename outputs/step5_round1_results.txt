@@ -1,0 +1,20 @@
+
+ROUND 1 RESULTS (CICIoT2023 - Device Spoofing)
+================================================
+Threshold θ*     : 0.40
+Accuracy         : 98.91%
+Precision        : 0.9568
+Recall           : 0.8289
+F1-Score         : 0.8883
+FPR              : 0.21%
+AUC-PR           : 0.9261
+TN=13472  FP=28  FN=128  TP=620
+              precision    recall  f1-score   support
+
+      Benign       0.99      1.00      0.99     13500
+     Spoofed       0.96      0.83      0.89       748
+
+    accuracy                           0.99     14248
+   macro avg       0.97      0.91      0.94     14248
+weighted avg       0.99      0.99      0.99     14248
+
